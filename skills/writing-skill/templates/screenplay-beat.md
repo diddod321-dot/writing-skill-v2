@@ -13,7 +13,7 @@ INT./EXT. [SPECIFIC 1:1 LOCATION] — [TIME OF DAY]
 [Room & Lighting Lock: room dimensions, floor/surface material, fixed furniture and landmarks with 1:1 dimensions and positions, named in-scene light source + frame edge + color temperature + shadow direction.]
 
 [Character Dossiers — Lock Once Before Beat 1]
-- [Full Name], [Age]: Baseline [x'xx"], [baseline weight lb]; Active scale [1:1 OR X.X in (scale ratio, derived weight oz/g)]; 1:7.5 adult proportions; Measurements [chest/bust-waist-hip in, shoulder width, arm/thigh/shin/neck/head proportions, build notes]; Hair/skin details; Clothing and exact condition [garment cut, fabric, fit, footwear/barefoot]; Distinctive stance, fidgets, weight shifts, expressions, stride, grip, speech, and habits.
+- [Full Name], [Age]: Baseline [x'xx"], [baseline weight lb]; Active scale [1:1 OR X.X in (scale ratio, derived weight oz/g)]; 1:7.5 adult proportions; Measurements [chest/bust-waist-hip in, shoulder width, arm/thigh/shin/neck/head proportions, build notes]; Hair/skin details [part side, length, identity marks with side]; Handedness; Clothing and exact condition [garment cut, fabric, fit, hem landmark, footwear/barefoot]; Accessories [material, size, left/right side, or explicitly none]; Distinctive stance, fidgets, weight shifts, expressions, stride, grip, speech, and habits.
 
 BEAT 1 [Time delta: +0.0s]
 1. Beat Index & Time Delta: Beat 1 | +0.0s | [location] | [light source, frame edge, color temperature].
@@ -33,6 +33,12 @@ BEAT 1 [Time delta: +0.0s]
    - Garment displacement: [...]
    - Breath or facial change: [...]
    - Time elapsed: [+0.Xs]
+   - Clock or elapsed-time reading: [...]
+   - Door, drawer, and cabinet angles: [...]
+   - Object placement where hands last left items: [...]
+   - Irreversible changes (melted ice, crumpled paper, eaten food, drink level): [...]
+   - Dampness, creases, hair displacement, wear: [...]
+   - Roster and any visible exit or entrance: [...]
 
 [BEAT 2, BEAT 3 ... same six fields, starting from the previous State Delta]
 

@@ -39,3 +39,11 @@ Modern image/video engines (Nano Banana, Veo, Flow) parse full grammatical prese
 7. **Clip Action Budget, Timestamps & Audio:**
    - Limit each 4–8 second video clip to one primary kinetic arc, or segment explicitly with timestamps (`0:00–0:03 ...`, `0:03–0:06 ...`).
    - Include concrete audio (`SFX:`, `Ambient:`, quoted dialogue) because joint audio-video parsing anchors physical impact timing (footsteps, fabric rustle, object taps).
+
+## 4. Literal Prompt Execution (Flow and image tools)
+
+- Execute every written clause: exact subject count, left/right limbs, contact points, attire, facing, and placement.
+- The written prompt overrides a reference image's pose, framing, lighting, and background. An appearance reference supplies face, build, and wardrobe only.
+- Do not drop, merge, or reinterpret written clauses. Do not add unprompted props, extras, effects, or clutter.
+- Keep the exact panel-to-panel action change that was scripted.
+- Panel count, when the user asks for panels in one image, matches the requested number exactly, in one borderless left-to-right row. See `camera-continuity-and-state-delta.md`, Section 6.

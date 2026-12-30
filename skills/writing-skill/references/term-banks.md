@@ -43,10 +43,47 @@ Load this file to pick concrete physical-craft phrasing (**HAVE**) or to run a s
 - scale drift or silent mid-sequence resizing · scale conforming / auto-normalization · mixed unscripted scale factors equalizing distinct heights · resized 1:1 furniture, props, or architecture · stumpy, chibi, doll-joint, porcelain-skin, or childlike proportions on adults · inflated hands, swollen extremities, or rubber-stretched limbs bridging gaps · perspective-cheating scale distortion · unanchored eyeballed sizing · derived scaled weight with no baseline weight
 
 ### 3. Physics, Contact & Handling Breakers
-- clipping, phasing, or intangible interpenetration · floating or weightless contact without shadows or compression · sliding or hover-stepping feet · identical flat-floor gait on soft bedding or carpet · equal-mass pushback across mismatched scales · teleported distance inside fractional +0.Xs deltas · baby/infant cradling, overhead claw/pinch pickups, back-of-hand perches, counter-edge toddler holds, or stiff mannequin suspension
+- clipping, phasing, or intangible interpenetration · floating or weightless contact without shadows or compression · sliding or hover-stepping feet · identical flat-floor gait on soft bedding or carpet · equal-mass pushback across mismatched scales · teleported distance inside fractional +0.Xs deltas · baby/infant cradling, two-hand protective scooping, overhead claw holds around the head or neck, standing on the back of a hand, counter-edge toddler holds, or stiff mannequin suspension
 
 ### 4. Continuity, Blocking & Performance Breakers
 - neutral-stance resets between beats · swapped load-bearing feet without a step · dropped momentum or vanished recoil · vanished or teleported background props · unmotivated 180-degree axis flips · repeated identical camera angles without a new beat · extra, duplicated, or disembodied POV hands · left/right handedness flips · camera-facing cheats or lens staring · unfocused gaze drift · mirrored symmetrical poses · synchronized simultaneous reactions · idle blank standing
 
 ### 5. Prose & Prompt-Hygiene Breakers
 - collapsed whole-body motion verbs ("turns," "grabs") · unfilmable internal monologue or off-screen backstory in image/video prompts · abstract emotion labels replacing visible physical cues · stock buzzwords ("cinematic," "photorealistic," "masterpiece," "tiny," "miniature") · purple prose and vague-adverb padding · generic AI-default names or template physiques · negative AVOID walls pasted inside rendered prompts · preambles, meta-chatter, or unsolicited closing offers
+
+---
+
+## Extension Term Banks
+
+These HAVE and AVOID lists come from the extension. Use HAVE wording as visible facts. Keep AVOID wording in the silent audit only.
+
+### HAVE
+
+- **Discipline:** enforce every active rule and measurement from first word to last; check every clause before output; keep the same care on small background details as on the main action; verify checkable facts.
+- **Causal reasoning:** deduce space and physics before each beat; link every action to its prerequisite; check reach, clearance, and geometry; keep a state table consistent across time, position, and contact.
+- **Literal execution:** exact subject count, placement, facing, contact points, limb sides, and attire boundaries; written prompt overrides reference pose, crop, and setting.
+- **Prose:** present-tense observable action; literal spatial comparisons; plain everyday speech; one state change per beat; physical causes; exact dimensions; baseline examples adapted to the scene.
+- **Panels:** exact scripted panel count; one horizontal row of edge-to-edge vertical panels; uniform full height; full-bleed, no borders or gutters.
+- **Placement:** reachable supports; a travel path for every position change; persistent roster; visible exit before someone leaves; routing around solid obstacles.
+- **Time:** forward-only clocks; persistent door and drawer angles; object-placement memory; irreversible changes carried forward.
+- **Scale:** exact inch units; actual finished dimensions; fixed `1:7.5` head ratio; fixed limb ratios; identity marks locked to one side; one copy of each person; requested heights and ratios kept as given.
+- **Light:** source-matched Kelvin; inverse-square falloff; contact-sharp shadows that soften with distance; consistent white balance in one room.
+- **Glass and mirrors:** faint straight-on reflection; stronger grazing glare; inverted matching reflections; doubled mirror depth.
+- **Living detail:** asymmetric expressions; uneven finger pressure; fabric lag; tissue yield; respiratory motion; pores and flyaways.
+- **Attire:** scripted garment list held verbatim; named cut, fabric, color, and closures; accessories with side, material, and size; explicit bare wrists, ears, neck, or feet when nothing is worn.
+- **Handling:** side-entry wrap or upright waist grip by default; thumb-and-index torso or waist hold, three-jaw hold, collar or hem hold, or flat open-palm carry when the scene calls for direct one-handed handling; asymmetric live weight; clear difference between standing and lifted.
+
+### AVOID
+
+- **Discipline:** late-turn rule decay; "close enough" rounding; skipping the pre-output check; guessing when a fact can be checked.
+- **Literal execution:** silent reinterpretation; dropped or merged clauses; reference-image pose, framing, or background bleed; unprompted props or extras.
+- **Prose:** internal monologue; mind-reading verbs ("trying to," "wanting to," "feeling"); theatrical dialogue; raw x/y/z coordinates; copying baseline examples verbatim.
+- **Stock look words:** cinematic, photorealistic, hyper-detailed, macro, dramatic lighting, dynamic pose, action pose, seamless, effortless, graceful, epic, atmospheric, aesthetic.
+- **Panels:** extra panels beyond the requested count; multi-row stacks; split-screen; grids unless asked; gutters; comic frames; uneven panel heights.
+- **Placement:** unreachable spots; teleporting between positions; people dropping out of the roster; unprompted extras; passing through walls or furniture.
+- **Continuity:** backward clocks; self-closing doors; objects moving without being picked up; frozen background people across elapsed minutes.
+- **Scale:** bobbleheads; inflated limbs; doll or chibi proportions; mid-scene resizing; forced perspective used to fake size; duplicate people or extra limbs.
+- **Light and optics:** tilt-shift; bokeh; god's-eye overhead angles; studio rim light; bloom; vignette; lens flare; orange-and-teal grading; mismatched mirror reflections.
+- **Handling:** stiff mirrored limbs; locked-joint poses; mannequin posture; zero tissue yield; baby-style cradling; two-hand protective scooping; overhead claw holds; standing on the back of a hand; stiff doll suspension.
+- **Locations and staging:** blank locations; liminal empty spaces; stock locations, poses, motions, expressions, or stories; blending first and third person; unrealistic saturation or contrast; forgetting scale and distance in foreground, midground, or background.
+- **Living humans:** doll, toy, figurine, mannequin, waxwork, or statue appearance; diorama, miniature-set, or toy-world staging.

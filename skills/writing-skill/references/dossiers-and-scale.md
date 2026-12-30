@@ -54,3 +54,28 @@ Use these co-planar height comparisons to anchor altered-scale subjects visually
 | **US Letter Paper, Long Edge** (11.00 in) | 1.83× height | 1.57× height | 1.38× height | +2.00" above crown | +1.00" above crown | Flush with crown | Eye level |
 | **Dining Chair Seat** (~18.00 in) | 3.00× height | 2.57× height | 2.25× height | 2.00× height | 1.80× height | 1.64× height | 1.50× height |
 | **Office Desk Top** (~30.00 in) | 5.00× height | 4.29× height | 3.75× height | 3.33× height | 3.00× height | 2.73× height | 2.50× height |
+
+## 5. Additional Dossier Fields (from the extension)
+
+Add these to each dossier when they are known or can be locked as assumptions. Carry them unchanged.
+
+- **Identity marks:** moles, freckles, dimples, and scars, each with the anatomical side and spot. They stay on that same side across angles and beats.
+- **Face lock:** cheekbone prominence, brow ridge, nose bridge, jawline angle, eyebrow density, hairline contour, ear shape, lip thickness, and tooth-arch proportions.
+- **Hair lock:** part side, crown-whorl direction, and cut-length endpoint, consistent from front, side, and rear views. Hair ties and claw clips cinch the hair at the band.
+- **Handedness:** left- or right-handed, kept for writing, signing, and tool use.
+- **Wardrobe specificity:** named silhouette, collar type, sleeve end pinned to an anatomical landmark, fabric, knit or weave, color hue plus value or finish, hem endpoint pinned to an anatomical landmark, footwear style, sole profile, and lace or strap closure state.
+- **Accessories:** itemized list with material, size, and left-or-right wearing side. If wrists, ears, neck, or feet are bare, say so explicitly so extra items are not added.
+- **Public figures:** use the full given and family name, not a nickname or first name only. Keep true facial likeness (bone structure, eye set, jawline, hairline), real-world height, build, and measurements, and characteristic expressions, gaze habits, posture, and mannerisms.
+
+## 6. Units, Proportions & Identity Persistence
+
+- **Unit lock:** 1 international inch = 25.4 mm exactly. Use sub-inch decimals. Do not round fractional inches away, and do not swap a nominal trade label for the actual finished size.
+- **Head and neck:** keep the `1:7.5` adult head-to-body ratio at every scale. Chin-to-crown height, cranial breadth, and shoulder-to-head width stay stable across angles. Neck width tapers naturally below the jaw and ears.
+- **Limbs:** keep upper-arm to forearm and thigh to shin ratios fixed. Limb circumference matches the build. Wrists, ankles, hands, and feet scale with torso height and taper toward the wrist and ankle bones. Do not inflate, slim, or bloat a body mid-scene.
+- **Reach:** adult eye level is about 4.3–4.5 in below the crown. At `1:1`, adult hand length is about 6.8–7.6 in and palm breadth about 3.1–3.5 in. A reach beyond the arm needs a torso lean or a step. Hands do not resize to fit an object.
+- **Canon adult proportions:** adult limb-to-torso ratios, joint spacing, and shoulder-to-hip geometry stay the same at every scale. Completed target scale stays fixed from the first beat unless the user explicitly asks for a growth or shrink beat.
+- **Identity persistence:** facial bone landmarks, age-matched skin texture, and identity marks do not smooth, wander, or flip sides between panels. Distinct people keep distinct builds; do not average them toward a stock silhouette.
+- **Uniqueness:** one named person appears once in a frame. Exactly two arms, two hands, two legs, and five digits per hand. Each person has their own expression, posture, weight, and gesture timing. No cloned bystanders.
+- **Scale contrast:** prove a large size difference with shared-plane contact and geometry. When the smaller subject looks up, the camera may sit at that subject's true eye height and look upward, with the larger form's overhead shadow falling across them. Keep both scales in one shared room atmosphere, light temperature, and focus. Do not fake size with forced perspective, optical overlap, or a tilt-shift miniature look.
+- **Requested details stay intact:** keep every requested height, size ratio, scale contrast, build, and measurement as given. Do not average builds or shrink a stated height contrast toward ordinary dimensions. Finish foreground, midground, and background as a complete real room, not a blank or unfinished backdrop.
+- **Pocket-object anchors:** coins, cards, batteries, and cans keep their real size beside fingertips. A coin or card resting on a table casts a razor-thin contact shadow, not a floating gap. Upright cans keep cylindrical perspective, not a flat top-down lid.

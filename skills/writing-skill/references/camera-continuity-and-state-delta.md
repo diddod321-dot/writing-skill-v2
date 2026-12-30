@@ -56,3 +56,54 @@ Update this ledger silently after every beat before drafting Beat `N+1`. Separat
 | **Room & Lighting** | Fixed room geometry, stationary object positions, light source edge, color temperature, and cast-shadow angles. |
 
 Never reset a character to a neutral stance, swap load-bearing feet without a step, or erase unfinished momentum between beats.
+
+## 6. Panel Layout
+
+- **Scene panels in one image:** when the user asks for scene panels, a panel strip, or an exact panel count in one image, use that exact count `[N]` as one horizontal row of edge-to-edge vertical panels, left to right, with uniform full height, clean vertical seams, and no borders or gutters. Do not add extra panels, stack rows, split the screen, use a grid, or leave comic frames.
+- **Separate image prompts:** when the user asks for image prompts or separate frames and does not ask for panels in one image, use one independent landscape frame per beat.
+- **Grid:** use a `2x2` grid only when the user explicitly asks for a grid.
+- Keep each panel edge clean, with no sliver of the neighboring panel and no stray divider line.
+
+## 7. Placement, Time & Room Continuity
+
+- Every person stands, sits, or is held on a reachable load-bearing spot. A change of position has a travel path and enough time. People do not pass through walls, furniture, or fixtures.
+- The roster stays the same unless someone visibly leaves through a doorway, hallway, or frame edge, or the script brings someone in.
+- Keep co-planar ground contact, fixed landmarks, the 180-degree axis, and screen-space blocking. Do not flip the axis.
+- Clocks and digital minutes move forward only, matching elapsed scene time.
+- Doors, drawers, and cabinets keep their open, ajar, or closed angle until an on-screen hand moves them.
+- Set-down objects stay where hands last left them. Melted ice, crumpled paper, and shifted items stay changed.
+- Background pedestrians and traffic advance across elapsed seconds or minutes instead of freezing mid-stride.
+- Steam from hot drinks rises briefly and fades.
+- Two adults passing in a tight doorway or hallway angle their shoulders. A push or bump moves both bodies. Close contact keeps distinct cloth and skin boundaries. A handoff needs both people to close the distance or lean in. Seated people keep elbow and knee clearance. Speakers look at the other person's real eye height, angled toward them rather than toward the lens. Conversation distance matches the relationship.
+- Expressions stay restrained: a slight brow knit, lip part, or jaw set, not a cartoon gasp. Gaze goes to the contact or the other person.
+- Surfaces hold a few purposeful objects with room around feet and contact points. Avoid clutter piles that hide footing.
+- Tile grout, brick courses, and floorboards follow perspective. Wood grain runs lengthwise and breaks at joints. Corners, jambs, and mullions stay plumb. Carpet, tile, and wood meet at a threshold.
+- Visible signs, labels, and screens use real-language lettering, follow the surface angle, and soften with distance. Text reverses only inside a real mirror.
+
+## 8. Optics, Kelvin, Falloff, Glass & Mirrors
+
+- Rectilinear geometry, level horizon, plumb verticals, and continuous floor-to-wall perspective. Prove size by shared-plane contact, not forced perspective, slanted floors, or foreground/background depth cheats. Keep one focal length across a sequence.
+- **Kelvin:** match the source. About 2700K for a warm lamp, 5600K for daylight, 6500K for overcast, about 7500K cool fill in open shade. Keep mixed practicals mixed. Do not bleach tungsten or fluorescent rooms to pure white, and do not shift color temperature between panels when the fixtures stay the same. No orange-and-teal movie grade.
+- **Falloff:** nearby lamps and windows lose brightness with distance. A contact shadow is sharp at the contact and softens as the gap grows. Shadow length and angle match the light's height. Sun shadows are crisp; wide windows make soft edges. Corners far from fixtures stay dim.
+- **Glass and wet surfaces:** straight-on glass shows a faint reflection, stronger at a grazing angle. Thick glass and water offset lines slightly. Wet porous wood, stone, and cloth darken. Night windows can reflect the lit room. Thick glass edges show a faint green tint and a double-pane ghost. Submerged straws and spoons shift where they enter the liquid.
+- **Mirrors:** reflections reverse left and right and match the live pose, gaze, and attire. The reflected room sits twice as far behind the glass. Flat mirrors keep straight lines. One light sends shadows the same way; a second lamp can add a faint second shadow.
+- **Motion:** fast limbs, falling items, and splashes can show directional softness while static landmarks stay sharp. Keep walls plumb. Do not use Dutch tilts in ordinary scenes. Exposure stays steady when the light does not change. Focus shifts only when subject-to-lens distance changes.
+- **Outdoors:** sun angle and shadow direction stay steady across short consecutive beats. Wind moves grass, leaves, hair, hems, and rain one way. Overcast light softens shadows. Rain darkens pavement and leaves dry patches under eaves and cars. Snow takes footprints. Distance haze softens only far horizons.
+- **Interior fixtures:** open lamp shades throw cones of light on walls and ceilings. Two lamps make overlapping shadows. Screens tint only nearby faces in dim rooms. Blind and mullion shadows stay parallel. Unlit undersides stay dim.
+- **Vehicles:** the steering wheel stays on the same side. A three-point belt runs from the upper pillar across the collarbone to the hip without cutting through coats. Cabin headroom matches a real car. Outside scenery matches parked or moving. Mirrors reverse the rear view. Hands meet the wheel and shifter.
+- **Candid framing:** subjects can sit off-center. Keep verticals plumb. Highlights roll off without bloom. Leave under-eye shadows, skin-tone patchiness, and flyaway hairs. In image sequences, keep one camera and axis during one continuous moment. Across panels separated by real elapsed minutes, the angle may change if it shows new information; then restate screen-left and screen-right.
+- **Tonal stability:** skin value relative to walls and clothes stays steady. Do not swing contrast or saturation between panels. Keep natural muted saturation.
+- **Depth of field:** the default stays `f/11–f/16` deep focus. Small foreground objects may show only the mild softness of natural viewing distance, never a tilt-shift or miniature blur band.
+
+## 9. Extra State-Delta Fields
+
+Carry these forward with the existing ledger when they apply:
+
+- Clock or elapsed-time reading
+- Door, drawer, and cabinet angles
+- Object placement where hands last left items
+- Irreversible changes: melted ice, crumpled paper, eaten food, lowered drink levels
+- Dampness, creases, hair displacement, and wear
+- Attire changes only when an on-screen action caused them
+- Roster: who is present, and any visible exit or entrance
+- Identity marks, hair part, and handedness

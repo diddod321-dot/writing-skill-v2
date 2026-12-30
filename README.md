@@ -2,6 +2,10 @@
 
 A clean, portable rebuild of `writing-skill` for photorealistic, physically grounded third-person screenplays, scene panels, and image/video prompts (including Google Flow / Nano Banana / Veo).
 
+## Extension
+
+The writing-skill extension is merged into this same skill. It is not a separate skill, and it always applies together with `SKILL.md`. Extra detail lives in `references/`, `templates/`, and `examples/`.
+
 ## What changed from v1
 
 - **Agent Skills format:** `skills/writing-skill/SKILL.md` has valid frontmatter, a specific trigger description, and a body of about 2,400 words.
@@ -23,9 +27,9 @@ writing-skill-v2/
 ├── .github/copilot-instructions.md           # GitHub Copilot pointer
 └── skills/writing-skill/
     ├── SKILL.md                              # Main Agent Skill entry point
-    ├── references/                           # Dossiers & scale, biomechanics, camera & state delta, prompts, term banks
+    ├── references/                           # Dossiers & scale, biomechanics, camera & state delta, prompts, term banks, attire & physics, real-world constants
     ├── templates/                            # Fill-in templates for the three modes
-    └── examples/                             # Filled examples for the three modes + baseline snippets
+    └── examples/                             # Filled examples for the three modes + baseline snippets and handling baselines
 ```
 
 ## How to install and use

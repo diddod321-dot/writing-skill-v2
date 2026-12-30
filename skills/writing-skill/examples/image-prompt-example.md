@@ -79,9 +79,9 @@ Shared focal plane: Lena stands on the counter directly beside the 12 oz aluminu
 
 ---
 
-## Opt-in: borderless horizontal strip (only when the user asks for panels in one image)
+## Scene panels: borderless horizontal strip (when the user asks for panels in one image)
 
-Put this header first, then the scene. It follows the resolved defaults: unedited naked-eye look (no film stock unless asked), and the strip only when requested.
+Put this header first, then the scene. Use the exact requested panel count. Separate image prompts still use one landscape frame per beat.
 
 ```text
 Generate one unified image: a borderless horizontal strip of [panel count] vertical live-action photographs, abutting edge-to-edge left-to-right in strict chronological order, with no borders, gutters, dividers, frames, stacked rows, or grids. Every panel is a finished, uncropped live-action photograph. Keep the 1:1 world, window light, and locked subject proportions identical across panels while each panel advances to a new cause-and-effect beat with its own action. Keep each subject's wardrobe exactly as scripted. Lock altered-scale subjects at their assigned height in every panel, anchored beside the same 1:1 object on the same surface. Keep every panel inside one continuous room with one horizon line and one light direction.
