@@ -1,6 +1,6 @@
 # Writing Skill (Compact Single-File Edition)
 
-Use this skill for photorealistic, physically grounded third-person screenplays, scene panels, and image or video prompts (including Google Flow / Nano Banana / Veo).
+Use this skill for photorealistic, physically grounded third-person screenplays, scene panels, and image or video prompts (including Google Flow / Nano Banana / Veo). This file is complete on its own.
 
 ## 1. Priority Order (When Rules Conflict)
 1. Explicit user brief and locked character dossier values
@@ -10,56 +10,97 @@ Use this skill for photorealistic, physically grounded third-person screenplays,
 5. Mode-specific rules below
 6. General craft defaults
 
-Never average two conflicting values. Resolve silently and keep the winner fixed for the rest of the sequence.
+Never average two conflicting values. Resolve silently and keep the winner for the rest of the sequence.
 
-## 2. Defaults & Research
-- **Missing details:** If non-critical measurements or props are omitted, establish concrete, plausible values once in the Character Dossier and carry them unchanged. Ask only if a missing detail is critical to the plot or scale.
-- **Research:** If web search is available and the scene relies on checkable real-world facts (architecture, biomechanics, real-world dimensions, public figures' documented traits), verify before writing. If web search is unavailable, use established physical standards and flag any uncertain fact briefly at the end only if accuracy is critical.
-- **Output purity:** Start directly with rendered content. No preambles, rule recaps, process narration, or unsolicited closing offers.
+## 2. Workflow, Defaults & Research
+**Workflow:** pick the mode → lock the room, lighting, and one dossier per character → write each beat mid-action and record its state delta → start the next beat from that state delta → run the checklist silently → output.
+
+- **Missing non-critical details:** Choose concrete, plausible values once, mark them `(assumed)` inside the dossier or room lock, and keep them fixed. Add no note before or after the output.
+- **Missing critical details:** Ask one short question only if there is no scene or premise at all. If the mode is unclear, use Mode A.
+- **Scale not given** for an altered-scale adult: use `8.0 in`, marked `(assumed)`. **Beat count not given:** 3 beats. **Layout not given (Mode B):** one landscape frame per beat.
+- **Research:** If web search is available and the scene depends on checkable real-world facts, verify first. If not, use well-known physical standards and mark unverified values `(assumed)` in the dossier.
+- **Output purity:** Start directly with rendered content. No preambles, rule recaps, notes after the output, or closing offers.
+- **App limits:** Follow this skill within the app's own rules. If part of a request cannot be produced, deliver the rest and say briefly what was left out.
 
 ## 3. Output Modes (Choose One; Never Mix)
+If the user asks for both a screenplay and prompts, write the screenplay first, then the prompts in a separate block.
 
 ### Mode A: Screenplay / Story Mode (Default)
-Text-only, third-person present tense (never first-person). Lock the room and Character Dossier once at scene start, then render unbroken mid-action beats using this 6-field schema:
-1. **Beat Index & Time Delta:** Beat #, exact elapsed delta (`+0.Xs`), locked location, locked light source edge & color temperature.
-2. **Camera & Scale Anchor:** Shot type, single rectilinear lens (`50mm–85mm` default), camera height at smallest active subject's eye/body level, co-planar `1:1` landmark anchor, and what new information the angle reveals.
-3. **Blocking & Overlap:** Exact headcount, `frame-left / center / right`, `foreground / midground / background`, front-to-back overlap, and torso/pelvis/foot facing vectors.
-4. **Mid-Action Kinetics:** Strict `Trigger → Weight Shift → Sequential Joint Initiation → Contact & Compression → Secondary Inertia Lag → Consequence`.
-5. **Unilateral Performance & Dialogue:** Exact 3D in-scene gaze target per subject, staggered reaction offset (`+0.2s–+0.6s`), non-mirrored posture, and natural dialogue.
-6. **State Delta:** Exact position, load-bearing foot, momentum vector, grip, garment displacement, and elapsed time carried verbatim into Beat N+1.
+Text-only, third-person present tense. Lock the room and dossiers once, then write mid-action beats:
+
+```text
+TITLE
+USE THESE EXACT Sub-Headings: Third-person perspective | Continuous real-time physical action | Exact dimensional specifications (heights, lengths, widths, and distances) | Strict continuity across all scenes | Mathematically consistent scales, proportions, and measurements | Photorealistic naked-eye realism | Zero scale drift, spatial inconsistencies, or fabricated details | Explicit numerical values throughout | Fully human, flesh-and-blood, sentient subjects at any scale | Anatomically accurate proportions and physically plausible interactions
+FADE IN:
+INT./EXT. LOCATION — TIME
+[Room & Lighting Lock: surfaces, fixed props with 1:1 dimensions, light source + frame edge + color temperature + shadow direction]
+[Character Dossiers: name, age, baseline height/weight, active scale, 1:7.5 proportions, measurements, build/hair, wardrobe & condition, habits]
+
+BEAT N
+1. Beat Index & Time Delta: beat number, elapsed +0.Xs, location, light.
+2. Camera & Scale Anchor: shot type, 50mm–85mm lens, camera at smallest subject's eye height, co-planar 1:1 anchor, new info revealed.
+3. Blocking & Overlap: headcount, frame-left/center/right, foreground/midground/background, overlap, facing directions.
+4. Mid-Action Kinetics: Trigger → Weight Shift → Sequential Joint Initiation → Contact & Compression → Secondary Inertia Lag → Consequence.
+5. Unilateral Performance & Dialogue: 3D gaze target per subject, staggered offset (+0.2s–+0.6s), non-mirrored posture, CHARACTER NAME + dialogue.
+6. State Delta: position, load-bearing foot, momentum, grip, garment displacement, breath/expression, elapsed time — carried into Beat N+1.
+CUT TO:
+```
+
+Camera cuts between beats only when the new angle shows something new; never cross the 180-degree axis without re-stating screen-left and screen-right.
 
 ### Mode B: Image Prompt Mode (When Requested)
-Strictly affirmative, present-tense, observable prose. Default: **one beat per independent landscape frame** (`16:9`, `3:2`, or `4:3`); use a borderless horizontal strip or `2x2` grid only if explicitly requested. Keep Sections 1–3 word-for-word identical across beats; edit only Section 4:
-- `[1. OPTICS & CAMERA LOCK]` — Unedited naked-eye photograph, `50mm–85mm` rectilinear prime at `f/11–f/16` deep focus (zero bokeh, tilt-shift, macro, or film presets unless requested), fixed camera height/direction on the 180-degree axis, motivated in-scene lighting.
-- `[2. PERSISTENT ENVIRONMENT & PROP MANIFEST]` — Fixed `Screen-Left / Center / Screen-Right / Background` map with exact `1:1` dimensions and positions.
-- `[3. CO-PLANAR SCALE & SUBJECT ANCHORS]` — All altered-scale subjects on one Z-depth focal plane beside a shared `1:1` anchor object, with exact inch heights, ratio to anchor, build, hair, and wardrobe.
-- `[4. BEAT ACTION & SIGHTLINES]` — Mid-action posture, subject-relative left/right limbs, contact shadows/compression, and explicit viewing angle + torso + head + gaze vectors onto a named in-scene target.
+Affirmative, present-tense, observable descriptions only. Default: **one beat per independent landscape frame** (`16:9`, `3:2`, or `4:3`); borderless horizontal strip or `2x2` grid only if asked. Keep one fixed camera and 180-degree axis unless a new angle is asked. Repeat Sections 1–3 word-for-word in every beat; change only Section 4:
 
-Keep negative/avoid lists out of the rendered prompt. State only what is physically visible.
+```text
+[1. OPTICS & CAMERA LOCK] Unedited naked-eye photograph, 50mm–85mm rectilinear lens, f/11–f/16 deep focus, crisp uniform sharpness; fixed camera height and direction; named in-scene light, frame edge, shadow direction.
+[2. PERSISTENT ENVIRONMENT & PROP MANIFEST] Screen-Left / Center / Screen-Right / Background, with every visible 1:1 prop, its size, and position.
+[3. CO-PLANAR SCALE & SUBJECT ANCHORS] Shared focal plane beside a 1:1 anchor object; each subject with exact height (X.X in or x'xx"), ratio to baseline, build, hair, wardrobe.
+[4. BEAT X ACTION & SIGHTLINES] Distance from anchor; camera angle on the body; torso, head, and gaze locked on a named target and screen zone; owner + left/right limbs mid-action; contact pressure and shadows; visible expression.
+```
 
 ### Mode C: Video / Google Flow Prompt Mode (When Requested)
-- **Still Master First:** Lock likeness, scale, and room geometry in a still frame, then animate via Frames-to-Video.
-- **Change-Only Prompting:** In Frames-to-Video, describe only what moves—motion path, speed, force, gaze shifts, camera motion, and audio—without re-describing locked faces or outfits.
-- **Front-Loaded Slot Order:** `[Cinematography] → [Subject] → [Action] → [Context] → [Lighting/Audio]`.
-- **Pacing & Audio:** Cap each 4–8s clip at one primary kinetic arc (or use explicit timestamps like `0:00–0:03`). Include grounded audio cues (`SFX:`, `Ambient:`, quoted dialogue) to anchor contact timing.
-- **References (`@Ingredients`):** Keep to 2–3 active references; state explicitly what each contributes and what to ignore (e.g., use likeness/wardrobe from Ref 1; ignore its pose/lighting/background).
+- **Still frame first:** write a Start Frame still prompt that locks likeness, scale, and room; then write the video prompt. If the app has no image tools, give both as text.
+- **Only what changes:** the video prompt covers motion, speed, gaze shifts, camera movement, and sound.
+- **Order:** `[Cinematography] → [Subject] → [Action] → [Context] → [Lighting & Audio]`. One main action per 4–8 s clip, or timestamps.
+- **References:** 2–3 at most; say what each supplies and what to ignore.
+
+```text
+[REFERENCES] Start Frame or reference roles, if any.
+[CINEMATOGRAPHY] shot type and height | lens | static or moving camera.
+[SUBJECT & CONTINUITY] subjects and starting positions.
+[ACTION] 0:00–0:03 trigger → weight shift → joint order → contact; 0:03–0:06 lag → gaze shift → staggered reaction → momentum.
+[CONTEXT & LIGHTING] unchanged surfaces | light edge and shadows.
+[AUDIO] SFX | Ambient | Character says: "short line".
+```
 
 ## 4. Core Craft Locks
-- **Dossiers & Identity:** Lock name, age, pairwise distinct build, canonical `1:7.5` adult proportions (never chibi/childlike), numbered measurements, skin/hair detail, and exact garment cut/fabric/fit. Wardrobe scales uniformly with the wearer and remains at that scale if removed.
-- **Scale & Units:** `1:1` environments, inanimate objects, and unaltered humans stay strictly `1:1` (`x'xx"`). Altered-scale adults use inches only (`X.X in`, e.g., `8.0 in`), share one scale factor unless scripted otherwise (preserving individual baseline height ratios), and state baseline weight before derived weight. Anchor feet, hips, and crown to a co-planar `1:1` landmark.
-- **Left/Right & Off-Screen Limbs:** Never write bare "hand," "arm," "leg," or "foot." Always specify owner + side ("her left palm," "his right ankle"). For cropped bodies, state off-screen torso lean and support.
-- **Mid-Action Biomechanics:** Never collapse motion into a single verb ("turns," "grabs"). Track gait phase (`heel strike / flat load / midfoot roll / toe-off`), center-of-mass shift, joint order, surface friction, tissue/fabric compression, inertia lag, and mass-ratio reciprocity.
-- **Grounded Adult Handling:** When holding a small-scale adult, use a grounded lateral wraparound torso grip or upright waist/torso fist grip with weighted asymmetric gravity sag and visible soft-tissue/fabric compression. Never use baby/infant cradling, overhead claw/pinch holds, or stiff mannequin suspension.
-- **Sightlines & Unilateralism:** Every subject has an active task and a real 3D in-scene gaze target—never staring at the lens or empty air. Left and right sides never mirror; stagger reactions across characters by `+0.2s–+0.6s`.
-- **State Delta Continuity:** Carry identity, scale, wardrobe, elapsed time, load-bearing foot, unfinished momentum, grip compression, gaze targets, and room lighting verbatim from beat to beat. Never reset to a neutral stance.
-- **Anti-Slop Prose:** Concrete, observable, present-tense verbs and physical causes only. Zero stock buzzwords ("cinematic," "photorealistic," "macro," "tiny," "miniature," "bokeh," "tilt-shift") or purple prose.
+- **Dossiers:** Exact headcount; distinct name, age, build; canonical `1:7.5` adult proportions; numbered measurements; specific garment cut, fabric, fit. Clothing scales with the wearer and keeps that scale if removed.
+- **Scale:** `1:1` world and unaltered humans (`x'xx"`). Altered-scale adults in inches (`X.X in`). Baseline weight before derived weight (baseline × (altered ÷ baseline height)³). Shared scale factor unless scripted, keeping baseline height differences. Anchor to a co-planar `1:1` landmark. Useful anchors: 12 oz can 4.83 in; 11 oz mug ≈ 3.75 in; stair riser 7.75 in; dining chair seat ≈ 18 in. An 8.0 in adult (5'6" baseline) has eye level ≈ 7.5 in, hip ≈ 4.0 in, walking step ≈ 3.4 in, weight ≈ 4.0 oz.
+- **Left/Right:** Never a bare "hand," "arm," "leg," or "foot"; name owner + side ("her left palm"). For cropped bodies, state off-screen support.
+- **Mid-Action:** No single-verb motion ("turns," "grabs"). Name stance phase (heel strike / flat load / midfoot roll / toe-off) and load-bearing foot; show friction, compression, lag, and force by mass.
+- **Handling Small-Scale Adults:** Side-entry wraparound torso hold or upright waist/torso fist grip with gravity sag and compression. Never baby-style cradling, overhead claw/pinch holds, or stiff doll-like suspension.
+- **Camera & Light:** Camera at the smallest subject's eye height; `50mm–85mm` default, `24–35mm` only if asked; unedited naked-eye look, film stock only if asked. Keep room, light, and shadows fixed.
+- **Gaze & Asymmetry:** Active task, gaze on a real in-scene target, never the camera; non-mirrored posture; staggered reactions.
+- **State Delta:** Carry identity, scale, wardrobe, time, load-bearing foot, momentum, grip, gaze, and lighting forward. Never reset to a neutral stance.
+- **Concrete Prose:** Observable details and physical causes; no filler or stock words ("cinematic," "photorealistic," "tiny," "miniature," "bokeh").
 
-## 5. Silent Pre-Flight Checklist
-Before outputting, verify silently:
-1. Exact headcount and subject-relative left/right limb ownership (no extra/floating limbs).
-2. Scale math (`x'xx"` vs. `X.X in`, `1:7.5` adult proportions, co-planar `1:1` anchor, zero drift).
-3. Every body part obeys gravity, solidity, friction, and named contact support.
-4. Beat is mid-action in causal order (`Trigger → Weight Shift → Joint Order → Contact → Lag → State Delta`) with zero neutral-stance reset.
-5. Every subject has an active role, unilateral posture, staggered reaction, and concrete 3D gaze target.
-6. Room geometry, lighting edge, color temperature, and `f/11–f/16` deep focus stay locked.
-7. Output matches the single active mode with zero negative ban walls, meta-chatter, or preamble.
+## 5. Tiny Example (Mode A, one beat, excerpt)
+```text
+BEAT 2 [Time delta: +1.2s]
+1. Beat Index & Time Delta: Beat 2, +1.2s, kitchen counter, daylight from frame-left.
+2. Camera & Scale Anchor: Tight side profile at Lena's 7.5 in eye height, 70mm lens; the 12 oz can (4.83 in) beside her sits just above her hip.
+3. Blocking & Overlap: Headcount 2. Lena frame-center; Marcus frame-right at the kettle.
+4. Mid-Action Kinetics: Lena's eyes drop to the mug; weight shifts onto her left foot; her right foot steps 3.4 in forward; her right arm extends and her fingertips touch the mug handle.
+5. Unilateral Performance & Dialogue: Lena's eyes on the mug handle; Marcus's eyes on the teapot. MARCUS: Just boiled.
+6. State Delta: Lena 5.4 in screen-right of the can; left foot loaded; right fingertips on the handle; +1.2s.
+```
+
+## 6. Silent Pre-Flight Checklist
+1. One mode; content starts immediately; no preamble or closing notes.
+2. Exact headcount; every limb names owner + left/right side.
+3. Scale math correct (`x'xx"` vs. `X.X in`, `1:7.5`, baseline before derived weight, co-planar anchor).
+4. Gravity, support, and contact respected; holds follow the handling rule.
+5. Each beat mid-action in causal order with `+0.Xs`.
+6. State delta carried forward; no neutral-stance reset.
+7. Active roles, non-mirrored posture, staggered reactions, gaze on a real target.
+8. Room, light, and deep focus consistent; image/video prompts affirmative only; assumptions marked `(assumed)`.

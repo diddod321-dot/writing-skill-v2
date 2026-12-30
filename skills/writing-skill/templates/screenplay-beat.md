@@ -1,29 +1,40 @@
-# Template: Screenplay Beat Sequence (Mode A)
+# Template: Screenplay Scene (Mode A)
 
-Fill every bracketed field with concrete, scene-specific facts. Delete instructional brackets before outputting.
+This keeps the layout of the original "Naked-Eye Reality Screenplay Template" and fills each beat with the 6-field schema. Fill every bracketed field with concrete, scene-specific facts. Mark values the user did not give as `(assumed)`. Remove all brackets before outputting. Filled example: `../examples/screenplay-example.md`.
 
 ```text
 [CONCISE NON-EXAGGERATED TITLE]
 
+USE THESE EXACT Sub-Headings: Third-person perspective | Continuous real-time physical action | Exact dimensional specifications (heights, lengths, widths, and distances) | Strict continuity across all scenes | Mathematically consistent scales, proportions, and measurements | Photorealistic naked-eye realism | Zero scale drift, spatial inconsistencies, or fabricated details | Explicit numerical values throughout | Fully human, flesh-and-blood, sentient subjects at any scale | Anatomically accurate proportions and physically plausible interactions
+
+FADE IN:
+
 INT./EXT. [SPECIFIC 1:1 LOCATION] — [TIME OF DAY]
-[Room & Lighting Lock: Room dimensions, floor/surface material, fixed furniture & landmarks, named in-scene light source + frame edge + color temperature + cast shadow direction.]
+[Room & Lighting Lock: room dimensions, floor/surface material, fixed furniture and landmarks with 1:1 dimensions and positions, named in-scene light source + frame edge + color temperature + shadow direction.]
 
 [Character Dossiers — Lock Once Before Beat 1]
-- [Full Name], [Age]: Baseline [x'xx"], [baseline weight lb]; Active scale [1:1 OR X.X in (scale ratio, derived weight oz/g)]; 1:7.5 adult proportions; Measurements [bust/chest-waist-hip in, shoulder width, build notes]; Hair/skin details; Exact wardrobe & condition [garment cut, fabric, fit, footwear/barefoot]; Signature stance, gait, and speech cadence.
+- [Full Name], [Age]: Baseline [x'xx"], [baseline weight lb]; Active scale [1:1 OR X.X in (scale ratio, derived weight oz/g)]; 1:7.5 adult proportions; Measurements [chest/bust-waist-hip in, shoulder width, arm/thigh/shin/neck/head proportions, build notes]; Hair/skin details; Clothing and exact condition [garment cut, fabric, fit, footwear/barefoot]; Distinctive stance, fidgets, weight shifts, expressions, stride, grip, speech, and habits.
 
 BEAT 1 [Time delta: +0.0s]
-1. Camera & Scale Anchor: [Shot type] | [50mm / 70mm / 85mm rectilinear prime] | Camera at [smallest active subject eye/body height] | Co-planar 1:1 anchor: [landmark & exact alignment to feet/hips/crown] | Reveals: [new spatial/action info].
-2. Blocking & Overlap: [Headcount] | Frame-left: [...] | Frame-center: [...] | Frame-right: [...] | Depth planes (FG/MG/BG) & front-to-back overlap | Torso, pelvis, and foot facing directions.
-3. Mid-Action Kinetics: [Physical trigger] → [Split-second weight shift onto owner's left/right foot & gait phase] → [Sequential joint order with explicit owner + left/right limbs] → [Solid contact, pressure, soft-tissue/fabric compression, friction] → [Hair/fabric/momentum inertia lag] → [Immediate postural consequence].
-4. Unilateral Performance & Dialogue: [Per-subject 3D in-scene gaze target] | [Reaction offset +0.2s–+0.6s] | [Asymmetrical posture/expression].
+1. Beat Index & Time Delta: Beat 1 | +0.0s | [location] | [light source, frame edge, color temperature].
+2. Camera & Scale Anchor: [Shot type: close, tight, or close-medium] | [50mm / 70mm / 85mm rectilinear prime] | Camera at [smallest active subject's eye height] | Co-planar 1:1 anchor: [landmark and exact alignment to feet/hips/crown] | Reveals: [new spatial/action info].
+3. Blocking & Overlap: [Headcount] | Frame-left: [...] | Frame-center: [...] | Frame-right: [...] | Foreground / midground / background landmarks and front-to-back overlap | Torso, pelvis, and foot facing directions.
+4. Mid-Action Kinetics: [Physical trigger] → [Eyes or head respond first] → [Weight shift onto owner's left/right foot, stance phase] → [Ankle, knee, hip, spine, shoulder, elbow, hand in anatomical order, owner + left/right] → [Hands or feet make measurable contact; pressure, compression, friction] → [Fabric, hair, and soft tissue lag] → [Visible consequence].
+5. Unilateral Performance & Dialogue: [Per-subject 3D in-scene gaze target] | [Reaction offset +0.2s–+0.6s] | [Asymmetrical posture/expression].
    [CHARACTER NAME]
    [Natural, grounded dialogue.]
-5. State Delta (Carry-Forward to Beat 2):
-   - Position & coordinates: [...]
+6. State Delta (Carry-Forward to Beat 2):
+   - New location / position: [...]
    - Load-bearing foot & gait phase: [...]
-   - Unfinished momentum vector: [...]
-   - Grip / contact compression & residue: [...]
+   - Momentum direction: [...]
+   - Hand grip, compression, and contact residue: [...]
+   - Locomotion and weight supports: [...]
+   - Surface contact: [...]
    - Garment displacement: [...]
-   - Breath / facial change: [...]
-   - Elapsed time: [+0.Xs]
+   - Breath or facial change: [...]
+   - Time elapsed: [+0.Xs]
+
+[BEAT 2, BEAT 3 ... same six fields, starting from the previous State Delta]
+
+CUT TO:
 ```

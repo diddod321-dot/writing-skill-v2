@@ -16,3 +16,16 @@ This file records every conflicting rule found in `diddod321-dot/writing-skill` 
 | 10 | **Template usage** | Execute templates verbatim with zero paraphrasing vs. use as a reference without copying template text | **Follow the schema and rules strictly; author original scene prose.** Never leave placeholder text in output. | Preserves structural consistency without producing robotic boilerplate. |
 | 11 | **Loading sub-skills / references** | "Utilize all files / no skimming sub-repos" vs. "load only relevant adapters" | **Progressive disclosure:** load `SKILL.md` first, then read only the matching files in `references/` and `templates/`. | Keeps context lean so models don't truncate or drop core rules. |
 | 12 | **Missing user details** | "Never guess or assume" vs. requiring exact numbered measurements for every character | **Lock concrete, plausible values once in the dossier** when non-critical details are omitted; ask a short clarifying question only if a missing constraint would invalidate the scene. | Prevents deadlocks while keeping measurements mathematically consistent across beats. |
+
+## Defaults added during the follow-up check
+
+These were not contradictions in v1; they are gaps where a model would otherwise have to guess.
+
+| # | Gap | Default | Why |
+|---|---|---|---|
+| 13 | Altered-scale height not given | Use `8.0 in`, marked `(assumed)`. | Middle of the original 6.0–12.0 in range and the height used in the original's own scale examples. |
+| 14 | Beat or panel count not given | 3 beats; one landscape frame per beat in image mode. | Enough to show carry-forward continuity without padding. |
+| 15 | Output mode unclear | Mode A (screenplay). If both a screenplay and prompts are asked for, screenplay first, then prompts in a separate block. | Matches the original default of text-only screenplay while still delivering prompts when asked. |
+| 16 | How to show assumed details | Mark them `(assumed)` inside the dossier or room lock; no note before or after the output. | Replaces the earlier "note uncertainty at the end", which conflicted with the zero-preamble / no-closing-offers rule. |
+| 17 | Screenplay beat numbering | The 6-field schema: 1 Beat Index & Time Delta, 2 Camera & Scale Anchor, 3 Blocking & Overlap, 4 Mid-Action Kinetics, 5 Unilateral Performance & Dialogue, 6 State Delta. | Matches the original 6-field schema; the first v2 draft numbered only five fields. |
+| 18 | Screenplay layout | Keep the original template layout (title, fixed sub-heading line, `FADE IN:`, dossiers, beats, `CUT TO:`) with the 6-field beats inside. | Keeps the user's original template. |

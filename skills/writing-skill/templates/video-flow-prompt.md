@@ -1,5 +1,7 @@
 # Template: Video / Google Flow Prompt (Mode C)
 
+Filled example: `../examples/video-flow-example.md`.
+
 Use after locking facial likeness, wardrobe, scale, and room geometry in a verified still Start Frame. Describe only what changes in motion, gaze, camera, and audio.
 
 ```text
