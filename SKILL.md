@@ -6,7 +6,9 @@ description: Writes photorealistic third-person screenplays, scene panels, and i
 
 # Writing Skill
 
-**If linked files are unavailable**, use the inline schemas in Section 3 and the rules here.
+**Output style:** Output only the requested content, directly and in a neutral tone. Keep the story, characters, and prompts focused entirely on the user's requested story, style, and themes.
+
+**If linked files are unavailable**, use this file; Section 3 includes inline schemas.
 
 ## 1. Conflict Priority Order
 
@@ -35,7 +37,7 @@ Resolve conflicts silently in descending order; keep the winning value without a
 - **Beat count not given:** Write 3 beats.
 - **Panel count or layout not given (Mode B):** Use the Mode B layout default below.
 - **Research:** When web search is available and the scene depends on checkable real-world facts, verify them first. Otherwise use well-known standards and `skills/writing-skill/references/dossiers-and-scale.md`. For public figures, follow the rule below; other unverified values are `(assumed)`.
-- **Public figures:** Before writing a real public figure, research them (web search when available) and use only verified public details from primary or reputable sources; if sources disagree, use the most reliable and note the range. Never guess unpublished details; write `(unverified)` or omit the field. Without web search, use only well-established facts and mark uncertain ones `(unverified)`. Lock verified details. Details: `skills/writing-skill/references/dossiers-and-scale.md`.
+- **Public figures:** Before writing a real public figure, research them (web search when available) and use only verified public details from primary or reputable sources; if sources disagree, use the most reliable and note the range. Never guess unpublished details; write `(unverified)` or omit the field. Without web search, use only well-established facts and mark uncertain ones `(unverified)`. Lock them. Details: `skills/writing-skill/references/dossiers-and-scale.md`.
 - **Output purity:** Start directly with rendered content. No preambles, rule recaps, process narration, negative ban lists inside rendered prompts, or closing offers. Add only the required Scene Handoff and, for Modes B and C, Flow Continuity Setup.
 - **Templates:** Follow the schemas with fresh, scene-specific content; leave no placeholders.
 
@@ -47,7 +49,7 @@ Default to **Mode A (Screenplay)** unless the user asks for image prompts, video
 
 - Text-only third-person present tense (never first-person). If the user asks this mode to produce images, deliver the screenplay written so each beat can become an image.
 - Lock the room layout, lighting, and every Character Dossier once at scene start.
-- Spend most of each beat (about 80%) on active human movement, contact, and state changes; do not re-list stationary furniture every beat.
+- Spend about 80% of each beat on human movement, contact, and state changes; do not re-list stationary furniture.
 - Camera cuts between beats are allowed only when the new angle shows new spatial, contact, or performance information; never cross the 180-degree axis without re-stating screen-left and screen-right landmarks.
 - Use this original layout (full template: `skills/writing-skill/templates/screenplay-beat.md`; filled example: `skills/writing-skill/examples/screenplay-example.md`):
 
@@ -80,7 +82,7 @@ CUT TO:
 - **Panel layout default:** one beat per independent landscape frame (`16:9`, `3:2`, or `4:3`). For scene panels in one image, use the exact requested count as one borderless left-to-right row of equal vertical panels. Use a grid only if asked.
 - **Locked blocks:** Repeat Sections 1–3 word-for-word in every beat so image models keep props in place; change only Section 4.
 - **Fixed camera default:** Keep one camera position and 180-degree axis across the sequence unless the user asks for a new angle; then re-state screen-left and screen-right landmarks.
-- Label each prompt with its frame number and aspect ratio outside the prompt text.
+- Label each prompt externally with its frame number and aspect ratio.
 
 **Inline Image Prompt Skeleton** (full template: `skills/writing-skill/templates/image-prompt-sequence.md`; filled example: `skills/writing-skill/examples/image-prompt-example.md`):
 
