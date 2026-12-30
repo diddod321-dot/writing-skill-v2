@@ -107,3 +107,7 @@ Carry these forward with the existing ledger when they apply:
 - Attire changes only when an on-screen action caused them
 - Roster: who is present, and any visible exit or entrance
 - Identity marks, hair part, and handedness
+
+## 10. Between Scenes and Clips
+
+The per-beat ledger becomes one compact [Scene Handoff](../templates/scene-handoff.md) at the end of every scene, clip, or prompt sequence. The next scene starts from that handoff; see [scene continuation](scene-continuation.md).

@@ -44,3 +44,5 @@ BEAT 1 [Time delta: +0.0s]
 
 CUT TO:
 ```
+
+After the final `CUT TO:` of every scene, add a filled [Scene Handoff](scene-handoff.md). When continuing, copy the handoff's locked dossiers and room and start from its last action.

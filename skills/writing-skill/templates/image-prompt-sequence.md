@@ -28,3 +28,5 @@ Shared Z-depth focal plane: All altered-scale subjects stand/move along the exac
 - Subject B: Positioned [exact inches] beside Subject A on the same focal plane. Viewed in [angle] facing [screen-space direction], gaze locked on [named target], executing [grounded mid-action pose] with [weight-bearing contact points].
 - 1:1 Subject: Anchored at [fixed position], torso and gaze oriented [screen-space direction], [explicit left/right hands/body] performing [continuous action], showing [natural real-time expression].
 ```
+
+After the last frame or the single strip prompt, add a filled [Scene Handoff](scene-handoff.md) for the final image state. Before the sequence, add a short separate **Flow Continuity Setup** following [scene continuation](../references/scene-continuation.md).

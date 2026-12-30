@@ -16,6 +16,8 @@ The writing-skill extension is merged into this same skill. It is not a separate
 - **Self-contained:** References to missing external files and unrelated adapters were removed.
 - **Original preserved:** `diddod321-dot/writing-skill` was left untouched as the archive.
 
+Every scene, video clip, and image-prompt sequence ends with a **Scene Handoff** block. Paste it into the next request, or say "continue", to start the next scene exactly where the last one ended.
+
 ## Repository layout
 
 ```text

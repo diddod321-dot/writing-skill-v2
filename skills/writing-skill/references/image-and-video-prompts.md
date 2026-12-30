@@ -24,15 +24,15 @@ Modern image/video engines (Nano Banana, Veo, Flow) parse full grammatical prese
 
 ## 3. Google Flow / Nano Banana / Veo Workflow (Mode C)
 
-1. **Build Still Masters First, Animate via Frames-to-Video:** Solve facial likeness, exact scale math, and room geometry in still mode (Nano Banana) first, then pass the verified still as the Start Frame in Frames-to-Video (Veo).
-2. **Prompt Only What Changes in Frames-to-Video:** Once the Start Frame locks identity, wardrobe, lighting, and room layout, do not re-describe faces or outfits in the video prompt—re-describing invites morphing. Restrict video text to motion path, force/speed, gaze shifts, camera movement, and sound.
+1. **Build Still Masters First, Animate via Frames:** Solve facial likeness, exact scale math, and room geometry in still mode (Nano Banana) first, then pass the verified still as the Start Frame in Flow **Video → Frames → + Add start frame** (previously called Frames to Video). For later clips, use the saved final frame of the previous clip.
+2. **Repeat a Compact Lock in Frames-to-Video:** Copy the same compact **Locked Continuity** line (characters, scale, current clothing and hair, room, lighting) word for word into every clip. Do not add new wording for faces or outfits between clips. The remaining video text covers motion path, force/speed, gaze shifts, camera movement, and sound.
 3. **Assign Explicit Roles & "Do-Not-Copy" Boundaries to `@Ingredients`:**
    - Keep active references lean (2–3 per shot: e.g., subject + key prop/room) with consistent labels (`Reference 1`, `Reference 2`).
    - *Appearance reference:* Pull exact face, build, proportions, and wardrobe; explicitly ignore its pose, framing, lighting, and background.
    - *Story-continuation reference (prior beat):* Carry forward exact room, lighting, contact points, garment creases, momentum, and elapsed time; advance to a new action/pose.
 4. **Prevent Multi-Beat Quality Loss:**
    - Draft and iterate at 1K–2K; branch beat variations in 1–2 hops directly from the sharpest approved master rather than re-feeding generated outputs over long chains. Upscale to 4K only on final selects.
-   - In SceneBuilder, continuous clip extensions hold facial likeness cleanly for ~3–4 extensions before drifting; cut to a fresh Start Frame past that point.
+   - Check facial likeness between clips joined in **Scenebuilder**; if it drifts, rebuild a start frame from the original character references while preserving the ending pose.
    - Match camera elevation, lens feel, and lighting closely between Start and End keyframes in Frames-to-Video to avoid rubbery interpolation.
 5. **High Thinking & Shadow Masking (Stills):** Use higher reasoning/thinking modes for complex multi-object occlusion or strict scale math. When editing/removing an object on a still, mask both the object and its cast shadow/reflection.
 6. **Lock Light Exclusivity:** Pair the named in-scene key light with explicit exclusivity ("lit solely by the warm tungsten desk lamp on frame-left, with natural shadow falloff and no overhead fill") to prevent automatic flattering studio fill.
@@ -47,3 +47,7 @@ Modern image/video engines (Nano Banana, Veo, Flow) parse full grammatical prese
 - Do not drop, merge, or reinterpret written clauses. Do not add unprompted props, extras, effects, or clutter.
 - Keep the exact panel-to-panel action change that was scripted.
 - Panel count, when the user asks for panels in one image, matches the requested number exactly, in one borderless left-to-right row. See `camera-continuity-and-state-delta.md`, Section 6.
+
+## 5. Continuing Across Scenes and Clips
+
+Add a **Flow Continuity Setup** before each video clip and each image sequence, and a **Scene Handoff** after each video clip and image sequence. Follow [scene continuation](scene-continuation.md) and [the handoff template](../templates/scene-handoff.md).

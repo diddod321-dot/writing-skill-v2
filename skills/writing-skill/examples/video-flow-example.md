@@ -2,7 +2,7 @@
 
 **Request this answers:** "Make a Flow video prompt where Lena (8.0 in, on the counter) pulls the mug toward herself while Marcus sets the kettle down."
 
-Workflow: build the Start Frame as a still first (Step 1), check it, then animate it with Frames to Video (Step 2). The video prompt describes only what changes.
+Workflow: build the Start Frame as a still first (Step 1), check it, then animate it with Frames to Video (Step 2). Every clip repeats one compact Locked Continuity line word for word; the rest describes the motion.
 
 ---
 
@@ -12,7 +12,16 @@ Workflow: build the Start Frame as a still first (Step 1), check it, then animat
 Eye-level three-quarter view at 7.5 in above a butcher-block kitchen counter, shot on a 70mm rectilinear prime lens at f/11 deep focus, crisp uniform sharpness across the counter and backsplash. Lena Ortiz, 8.0 in tall (1:8.25 of her 5'6" baseline), adult 1:7.5 proportions, dark brown hair in a low bun, heather-gray cotton crew-neck T-shirt, black cotton leggings, barefoot, stands 5.4 in screen-right of an upright 12 oz aluminum can (4.83 in tall) on the same counter surface, facing screen-right. Her right fingertips touch the handle of an 11 oz ceramic mug (3.75 in tall) and her left hand is open beside it. On screen-right, Marcus Hale, 6'0", navy henley, holds a white electric kettle tilted over a teapot. Soft daylight from the window on frame-left, shadows falling toward frame-right, lit solely by that window.
 ```
 
-## Step 2: Frames to Video (6-second clip)
+## Step 2: Flow Frames (6-second clip)
+
+```text
+=== FLOW CONTINUITY SETUP — Clip 1, 6 seconds, aspect ratio 16:9 ===
+- Character references: save the character images used for Lena Ortiz and Marcus Hale, and reuse those same images in every following clip (Flow Ingredients, or as references with Extend).
+- Start: use the Step 1 image in Flow Video → Frames → + Add start frame.
+- One change: Lena pulls the mug toward herself. Keep 16:9 and the static 70mm camera.
+- Text-only fallback: paste the unchanged Locked Continuity line and the starting pose from Step 1 with the action.
+=== END FLOW CONTINUITY SETUP ===
+```
 
 ```text
 [REFERENCES]
@@ -20,6 +29,9 @@ Eye-level three-quarter view at 7.5 in above a butcher-block kitchen counter, sh
 
 [CINEMATOGRAPHY]
 Eye-level three-quarter view at Lena's eye height, 70mm rectilinear lens, locked static camera.
+
+[LOCKED CONTINUITY]
+Lena Ortiz, 8.0 in, dark brown hair in a low bun, heather-gray cotton crew-neck T-shirt, black cotton leggings, barefoot; Marcus Hale, 6'0", short black hair, trimmed beard, navy henley; butcher-block kitchen counter, tiled backsplash, upright 12 oz can; soft daylight from frame-left window.
 
 [SUBJECT & CONTINUITY]
 Lena at the mug; Marcus at the kettle on screen-right.

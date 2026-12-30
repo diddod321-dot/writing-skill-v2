@@ -2,7 +2,16 @@
 
 Filled example: `../examples/video-flow-example.md`.
 
-Use after locking facial likeness, wardrobe, scale, and room geometry in a verified still Start Frame. Describe only what changes in motion, gaze, camera, and audio.
+Output the setup block separately from the generation prompt. Only the generation prompt is pasted into the tool. For a continuation, the next clip starts from the previous [Scene Handoff](scene-handoff.md).
+
+```text
+=== FLOW CONTINUITY SETUP — Clip [N], [4–8] seconds, aspect ratio [ratio] ===
+- Character references: reuse [same saved character reference names] as in every clip.
+- Start: [first clip: create Start Frame / continuation: save previous clip's final frame with Save frame and use Flow Video → Frames → + Add start frame; or use Extend].
+- One change: [single main change in this clip]. Keep [aspect ratio], camera position, lens, and direction.
+- Text-only fallback: paste the unchanged Locked Continuity line and exact starting pose with the action.
+=== END FLOW CONTINUITY SETUP ===
+```
 
 ```text
 [REFERENCES / @INGREDIENTS BINDING (if applicable)]
@@ -12,8 +21,11 @@ Use after locking facial likeness, wardrobe, scale, and room geometry in a verif
 [CINEMATOGRAPHY]
 [Camera elevation & shot type, e.g., eye-level medium close-up at smallest subject height], [50mm / 70mm rectilinear lens, f/11 deep focus], [static locked camera OR slow motivated lateral tracking move].
 
+[LOCKED CONTINUITY — COPY WORD FOR WORD EVERY CLIP]
+[Characters with scale and current clothing/hair | room and fixed props | lighting.]
+
 [SUBJECT & CONTINUITY]
-[Named subject(s) in current starting position from Start Frame—do not re-describe locked face/outfit].
+[Named subject(s) in current starting position from Start Frame].
 
 [ACTION — ONE PRIMARY KINETIC ARC OR TIMESTAMPS]
 - 0:00–0:03: [Trigger → weight shift onto owner's left/right foot → sequential joint motion → physical contact & compression].
@@ -27,3 +39,5 @@ Use after locking facial likeness, wardrobe, scale, and room geometry in a verif
 - Ambient: [Subtle room tone matching the locked interior].
 - Dialogue: [Character Name] says: "[Exact short quoted line.]"
 ```
+
+After each clip, add a filled [Scene Handoff](scene-handoff.md).
