@@ -1,5 +1,7 @@
 # Template: Still-Image Prompt Sequence (Mode B)
 
+For every real public figure, use researched details only for fixed physical identity. Never use their known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, or persona; use each only when the user's prompt specifies it. Take clothing, styling, setting, and actions only from the user's prompt; fill unspecified scene details with neutral defaults.
+
 Filled example: `../examples/image-prompt-example.md`.
 
 Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.

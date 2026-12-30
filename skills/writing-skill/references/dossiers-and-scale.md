@@ -59,7 +59,7 @@ Use these co-planar height comparisons to anchor altered-scale subjects visually
 
 ## 5. Additional Dossier Fields (from the extension)
 
-Add every field below to each fictional character's dossier, marking assumed values `(assumed)`. For public figures, add only fields supported under Section 8. Carry all fields unchanged.
+Add every field below to each fictional character's dossier, marking assumed values `(assumed)`. For public figures, fill identity fields and scene fields separately under Section 8. Carry all fields unchanged.
 
 - **Identity marks:** moles, freckles, dimples, and scars, each with the anatomical side and spot. They stay on that same side across angles and beats.
 - **Face lock:** cheekbone prominence, brow ridge, nose bridge, jawline angle, eyebrow density, hairline contour, ear shape, lip thickness, and tooth-arch proportions.
@@ -106,11 +106,15 @@ Record fitting measurements for every fictional character (for public figures, s
 
 ## 8. Public Figures
 
-When a real public figure is named, research that person before writing the dossier. Use web search when available.
+When a real public figure is named, research that person before writing the dossier. With web search: search the web.
 
-- **Documented details only:** Use verified, publicly documented details: official or reliably reported height, hair color and style, eye color, distinctive features, and typical look for the era or event mentioned.
-- **Name and likeness:** Use the full given and family name. Keep true facial likeness, characteristic expressions, posture, and mannerisms supported by those sources.
+- **Fixed physical identity only:** Research and use only verified, publicly documented details of the person's fixed physical identity: official or reliably reported height, face, hair color, eye color, and distinctive marks.
+- **Name and likeness:** Use the full given and family name. Keep true facial likeness based on those sources.
 - **Sources:** Use primary sources; without primary sources, use reputable reporting. If sources disagree, use the most reliable one and note the reported range in the dossier, for example: height 5'9" (reported range 5'9"–5'10").
-- **Missing details:** Do not invent or estimate details that are not reliably published, such as private body measurements, weight, or undocumented facial details. Write the field as (unverified) or leave it out. This section takes precedence over filling missing details with (assumed) values and over deriving individual body measurements from canonical ratios.
-- **No web search:** Use only well-established facts. Mark anything uncertain as (unverified).
-- **Lock and scale:** Lock the verified details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale only documented measurements; leave undocumented ones as (unverified) or omitted. Update hair and clothing for a documented different era or event, or through an on-screen action.
+- **Missing physical details:** Never invent or estimate physical details that are not reliably published, such as private body measurements, weight, or undocumented facial details. Write the field as (unverified) or leave it out. This section takes precedence over filling missing physical details with (assumed) values and over deriving individual body measurements from canonical ratios.
+- **No web search:** Use only well-established facts about fixed physical identity. Mark anything uncertain as (unverified).
+- **No signature defaults:** Never apply any generic or signature default associated with the public figure: known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, mannerisms, gestures, or persona. Use each such element only when the user's prompt specifies that element.
+- **Scene details:** Take clothing, styling, setting, and actions only from the user's prompt. For every scene detail the user did not specify, use this skill's normal neutral defaults and mark it (assumed); never use the person's typical look for any era or event. Use plain everyday clothing with full ordinary coverage, plain natural hair in their verified color, no added makeup or accessories, empty hands unless the scripted action requires an object, a plain ordinary setting, neutral posture, and neutral speech consistent with the user's scene. Keep these details ordinary and distinct from the person's known signature elements.
+- **References:** Use appearance reference images only to extract fixed facial and physical identity; never copy clothing, hairstyle, makeup, accessories, props, pose, or setting from them.
+- **Lock and scale:** Lock the verified physical details and the scene details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale only documented measurements; leave undocumented ones as (unverified) or omitted. Change hair, clothing, setting, or actions only through the user's explicit instructions or an on-screen action following the user's prompt.
+- **Audit:** Before output, compare every element of each public figure against the dossier. Remove every signature or generic public-figure element that the user's prompt does not specify, replace it with a neutral default, and re-check.

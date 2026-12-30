@@ -2,7 +2,7 @@
 
 Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.
 
-This keeps the layout of the original "Naked-Eye Reality Screenplay Template" and fills each beat with the 6-field schema. Fill every bracketed field with concrete, scene-specific facts. Mark values the user did not give as `(assumed)`, except for real public figures as noted below. Remove all brackets before outputting. Filled example: `../examples/screenplay-example.md`.
+This keeps the layout of the original "Naked-Eye Reality Screenplay Template" and fills each beat with the 6-field schema. Fill every bracketed field with concrete, scene-specific facts. Mark values the user did not give as `(assumed)`; for real public figures, follow the note below. Remove all brackets before outputting. Filled example: `../examples/screenplay-example.md`.
 
 ```text
 [CONCISE NON-EXAGGERATED TITLE]
@@ -49,4 +49,4 @@ CUT TO:
 
 After the final `CUT TO:` of every scene, add a filled [Scene Handoff](scene-handoff.md). When continuing, copy the handoff's locked dossiers and room and start from its last action.
 
-For a real public figure, research first and use verified public details only; see [Section 8 of the dossier reference](../references/dossiers-and-scale.md#8-public-figures). Mark unpublished or uncertain fields `(unverified)` or omit them.
+For a real public figure, research first and use verified public details only for fixed physical identity: height, face, hair color, eye color, and distinctive marks; see [Section 8 of the dossier reference](../references/dossiers-and-scale.md#8-public-figures). Mark unpublished or uncertain physical fields `(unverified)` or omit them. Never apply the person's known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, or persona; use each only when the user's prompt specifies it. Take clothing, styling, setting, and actions only from the user's prompt. Fill every unspecified scene detail with the skill's normal neutral defaults, marked `(assumed)`, never the person's typical look.

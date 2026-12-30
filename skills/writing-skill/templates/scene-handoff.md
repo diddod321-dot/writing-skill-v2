@@ -1,5 +1,7 @@
 # Template: Scene Handoff (All Modes)
 
+For every real public figure, use researched details only for fixed physical identity. Never use their known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, or persona; use each only when the user's prompt specifies it. Take clothing, styling, setting, and actions only from the user's prompt; fill unspecified scene details with neutral defaults. Carry forward only the locked dossier details.
+
 Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md. Carry this same visual reality into every continuation.
 
 Output one filled block at the end of every scene, every video clip, and every image-prompt sequence, in Modes A, B, and C. Put it outside the generation prompt, between the two marker lines, so the user can copy it. Remove brackets and fill every line. Write `none` only when a field really has nothing. Never write `same as above`: a pasted handoff must work by itself in a new chat.

@@ -1,5 +1,7 @@
 # Template: Video / Google Flow Prompt (Mode C)
 
+For every real public figure, use researched details only for fixed physical identity. Never use their known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, or persona; use each only when the user's prompt specifies it. Take clothing, styling, setting, and actions only from the user's prompt; fill unspecified scene details with neutral defaults.
+
 Filled example: `../examples/video-flow-example.md`.
 
 Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.
@@ -18,7 +20,7 @@ Output the setup block separately from the generation prompt. Only the generatio
 ```text
 [REFERENCES / @INGREDIENTS BINDING]
 - Reference 1 (Start Frame / Continuation): Carry forward exact room, lighting, contact points, garment creases, and locked scale; advance directly into the motion below.
-- Reference 2 (Appearance only; include when the prompt uses a second reference): Pull facial likeness and wardrobe fit only; ignore its pose, framing, lighting, and background.
+- Reference 2 (Appearance only; include when the prompt uses a second reference): Pull facial likeness and wardrobe fit only; for public figures, pull fixed physical identity only. Ignore its pose, framing, lighting, and background.
 
 [CINEMATOGRAPHY]
 [Unedited naked-eye reality with real materials and natural in-scene light; camera elevation & shot type, e.g., eye-level medium close-up at smallest subject height], [50mm / 70mm rectilinear lens, f/11 deep focus], [static locked camera OR slow motivated lateral tracking move].
