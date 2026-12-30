@@ -11,7 +11,7 @@ Lock one dossier per `Character Subject` before Beat 1. Carry every locked value
 - **Identity & Headcount:** Full name, exact age, and exact headcount per scene. Pairwise distinct builds, faces, silhouettes, hair, and speech rhythms—never clone defaults or reuse prior-chat names when new characters are requested.
 - **Canonical Adult Proportions (`1:7.5`):** All adult subjects at every scale maintain 7.5-heads-tall adult proportions (head = `H / 7.5`, eye level = `0.933 H`, shoulder = `0.82 H`, hip midpoint = `0.50 H`, knee = `0.28 H`, outer shoulder breadth ≈ `0.24 H`, foot length ≈ `0.15 H`). Never compress altered-scale adults into stumpy, chibi, or childlike proportions.
 - **Numbered Measurements:** Use tailor-style numbers. Record baseline height (`x'xx"`), baseline weight (lb), and every tailoring measurement in Section 7, with baseline values first and active-scale values second. For real public figures, follow Section 8.
-- **Wardrobe & Persistence:** Specify exact garment cut, fabric weave/weight, fit, fasteners, wear state, and footwear/barefoot status. A character's own wardrobe scales uniformly with the wearer and stays permanently at that exact scale in one fixed drop spot if removed. For improvised clothing, see [makeshift clothing](makeshift-clothing.md).
+- **Wardrobe & Persistence:** Specify exact garment cut, fabric weave/weight, fit, fasteners, wear state, and footwear/barefoot status under Section 9. A character's own wardrobe scales uniformly with the wearer and stays permanently at that exact scale in one fixed drop spot if removed. For improvised clothing, see [makeshift clothing](makeshift-clothing.md).
 - **Subject-Relative Handedness:** Always track left vs. right from the subject's own body orientation (never flip left/right across camera cuts).
 
 ## 2. Scale Integrity & World Anchoring
@@ -62,10 +62,10 @@ Use these co-planar height comparisons to anchor altered-scale subjects visually
 Add every field below to each fictional character's dossier, marking assumed values `(assumed)`. For public figures, fill identity fields and scene fields separately under Section 8. Carry all fields unchanged.
 
 - **Identity marks:** moles, freckles, dimples, and scars, each with the anatomical side and spot. They stay on that same side across angles and beats.
-- **Face lock:** cheekbone prominence, brow ridge, nose bridge, jawline angle, eyebrow density, hairline contour, ear shape, lip thickness, and tooth-arch proportions.
+- **Face lock:** cheekbone prominence, brow ridge, nose bridge, jawline angle, eyebrow density, hairline contour, ear shape (animal ears under Section 9), lip thickness, and tooth-arch proportions.
 - **Hair lock:** part side, crown-whorl direction, and cut-length endpoint, consistent from front, side, and rear views. Hair ties and claw clips cinch the hair at the band.
 - **Handedness:** left- or right-handed, kept for writing, signing, and tool use.
-- **Wardrobe specificity:** named silhouette, collar type, sleeve end pinned to an anatomical landmark, fabric, knit or weave, color hue plus value or finish, hem endpoint pinned to an anatomical landmark, footwear style, sole profile, and lace or strap closure state.
+- **Wardrobe specificity:** named silhouette, collar type, sleeve end pinned to an anatomical landmark, fabric, knit or weave, color hue plus value or finish, hem endpoint pinned to an anatomical landmark, and, when footwear is present under Section 9, footwear style, sole profile, and lace or strap closure state.
 - **Accessories:** itemized list with material, size, and left-or-right wearing side. If wrists, ears, neck, or feet are bare, say so explicitly so extra items are not added.
 - **Reference image:** Record and apply both locks in Section 9.
 - **Public figures:** see Section 8.
@@ -115,7 +115,7 @@ When a real public figure is named, research that person before writing the doss
 - **Missing physical details:** Never invent or estimate physical details that are not reliably published, such as private body measurements, weight, or undocumented facial details. Write the field as (unverified) or leave it out. This section takes precedence over filling missing physical details with (assumed) values and over deriving individual body measurements from canonical ratios.
 - **No web search:** Use only well-established facts about fixed physical identity. Mark anything uncertain as (unverified).
 - **No signature defaults:** Never apply any generic or signature default associated with the public figure: known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, mannerisms, gestures, or persona. Use each such element only when the user's prompt specifies that element or the user-provided reference image shows it among the elements in Section 9.
-- **Scene details:** Take clothing, styling, setting, and actions only from the user's prompt. For every scene detail the user did not specify, use this skill's normal neutral defaults and mark it (assumed); never use the person's typical look for any era or event. Use plain everyday clothing with full ordinary coverage, plain natural hair in their verified color (hair color and cut from a user-provided reference under Section 9), no added makeup or accessories beyond Section 9 reference elements, empty hands unless the scripted action or Section 9 requires an object, a plain ordinary setting, neutral posture, and neutral speech consistent with the user's scene. Keep these details ordinary and distinct from the person's known signature elements.
+- **Scene details:** Take clothing, styling, setting, and actions only from the user's prompt. For every scene detail the user did not specify, use this skill's normal neutral defaults and mark it (assumed); never use the person's typical look for any era or event. Use plain everyday clothing with full ordinary coverage and footwear under Section 9, including any reference-locked cloaks/capes, plain natural hair in their verified color (hair color and cut from a user-provided reference under Section 9), no added makeup or accessories beyond Section 9 reference elements, empty hands unless the scripted action or Section 9 requires an object, a plain ordinary setting, neutral posture, and neutral speech consistent with the user's scene. Keep these details ordinary and distinct from the person's known signature elements.
 - **References:** Use user-provided reference images under Section 9. Never copy clothing, makeup, poses, or settings from them, and never add signature elements from the person's known appearance.
 - **Lock and scale:** Lock the verified physical details and the scene details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale documented measurements and qualities locked from the user-provided reference under Section 9; leave unpublished numerical measurements as (unverified) or omitted. Change hair, clothing, setting, or actions only through the user's explicit instructions or an on-screen action following the user's prompt; establish initial hair and reference elements under Section 9.
 - **Audit:** Before output, compare every element of each public figure against the dossier. Remove every signature or generic public-figure element that neither the user's prompt nor the listed elements in the user-provided reference under Section 9 specify, replace it with a neutral default, and re-check. Verify both Section 9 locks.
@@ -124,14 +124,23 @@ When a real public figure is named, research that person before writing the doss
 
 Both locks are mandatory. Apply both locks exactly whenever the user provides a reference image. Record the locked features in the character's dossier and carry them unchanged across scenes and Scene Handoffs.
 
+Use these locks inside each screenplay character dossier, and carry that dossier into every scene, image prompt, and video prompt.
+
+### Realism Conversion
+
+- Convert every illustration, anime, or 2D-art reference into a fully realistic, high-detail real-human photographic subject with adult proportions. Preserve the core identity: face structure, eyes, hair color and cut, and distinctive features.
+- **Skin and tissue:** Describe micro-pores, natural skin texture, and natural skin-oil highlights. Show realistic weight and gravity acting on soft tissue.
+- **Image output:** Never include labels, text overlays, UI, watermarks, moiré, digital fringing, or 2D/anime shading in generated images or video. In prompts, describe a clean, unmarked photographic image with smooth natural colors and real-world light.
+
 ### Identity & Element Lock
 
-- **Face and hair:** Replicate the exact facial structure, eyes, nose, lips, jaw, hair color, and hair cut from the reference.
-- **Elements:** Replicate tattoos, scars, jewelry, headwear, eye patches, weapons, and bags, keeping their appearance and original anatomical side or position.
-- **Animal ears:** Where the reference shows animal ears, remove the human ears and place the animal ear base at the same position. Render the fur, skin, and attachment with realistic texture and light.
+- **Face and hair:** Replicate the exact facial structure, eyes, nose, lips, jaw, hair color, and hair cut from the reference. Take identity only from the reference and dossier; never add random facial traits, hair-color variations, or eyebrow modifiers.
+- **Elements:** In every applicable view, replicate tattoos, body paint, scars, birthmarks, jewelry/accessories, headwear (hats, crowns, tiaras), eye patches, bags, backpacks, cloaks/capes, held or equipped weapons, animal ears, and accompanying animals. Keep each element on the same anatomical side and in the same position as the reference.
+- **Animal ears:** Where the reference shows animal ears, the character has no human ears at all. In every view, the ear base starts exactly where human ears would be and continues seamlessly up into the animal ears as one continuous structure. Render the fur, skin, and attachment with realistic texture and light.
 - **Animals:** Replicate every animal present in the reference, including its species, size, coloring, and markings.
-- **Expression:** Close-ups keep the reference expression. Full-body views use a flat neutral expression (真顔): closed lips, relaxed face.
-- **Clothing:** Clothing follows the user's prompt under the existing clothing rules.
+- **Expression:** Close-up shots reproduce the reference expression exactly. Full-body shots use a flat neutral resting face (真顔): closed lips, relaxed face. Set expression by shot type.
+- **Clothing:** Clothing follows the user's prompt under the existing clothing rules. Replicate cloaks/capes from the reference under the element lock; the user's explicit clothing instructions take priority.
+- **Footwear:** Replicate socks, tights, or shoes only when present in the reference or the user's prompt; the user's prompt takes priority. With neither, the character is barefoot. Record footwear in the dossier and carry it forward across continuations until the user's prompt or a scripted action changes it.
 
 ### Physique Lock
 
@@ -144,7 +153,7 @@ Both locks are mandatory. Apply both locks exactly whenever the user provides a 
 ### Public Figures With a Reference Image
 
 - Combine verified research on fixed physical identity with the user-provided reference image. Where they differ on the listed reference features, use the user-provided reference image.
-- Treat the listed identity elements, animal features, animals, and physique visible in the user-provided reference as specified by the user for that character.
+- Treat the listed identity elements, footwear, animal features, animals, and physique visible in the user-provided reference as specified by the user for that character.
 - Never add any outfit, costume, uniform, hairstyle, makeup, accessory, prop, pose, setting, catchphrase, or persona from the person's known appearance beyond what the user's prompt or user-provided reference specifies.
-- Take clothing, setting, and actions only from the user's prompt; fill every remaining unspecified scene detail with neutral defaults.
+- Take clothing, setting, and actions only from the user's prompt, retaining the cloaks/capes and footwear specified by the user-provided reference above; the user's explicit instructions take priority. Fill every remaining unspecified scene detail with neutral defaults.
 - The written prompt overrides the reference image's pose, framing, lighting, and background.

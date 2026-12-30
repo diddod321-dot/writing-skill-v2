@@ -75,7 +75,7 @@ Never reset a character to a neutral stance, swap load-bearing feet without a st
 - Background pedestrians and traffic advance across elapsed seconds or minutes instead of freezing mid-stride.
 - Steam from hot drinks rises briefly and fades.
 - Two adults passing in a tight doorway or hallway angle their shoulders. A push or bump moves both bodies. Close contact keeps distinct cloth and skin boundaries. A handoff needs both people to close the distance or lean in. Seated people keep elbow and knee clearance. Speakers look at the other person's real eye height, angled toward them rather than toward the lens. Conversation distance matches the relationship.
-- Expressions stay restrained: a slight brow knit, lip part, or jaw set, not a cartoon gasp. Gaze goes to the contact or the other person.
+- With a reference image, close-up shots reproduce the reference expression exactly and full-body shots use a flat neutral resting face (closed lips, relaxed). Other expressions stay restrained: a slight brow knit, lip part, or jaw set, not a cartoon gasp. Gaze goes to the contact or the other person.
 - Surfaces hold a few purposeful objects with room around feet and contact points. Never add clutter piles that hide footing.
 - Tile grout, brick courses, and floorboards follow perspective. Wood grain runs lengthwise and breaks at joints. Corners, jambs, and mullions stay plumb. Carpet, tile, and wood meet at a threshold.
 - Visible signs, labels, and screens use real-language lettering, follow the surface angle, and soften with distance. Text reverses only inside a real mirror.

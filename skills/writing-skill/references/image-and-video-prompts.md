@@ -1,6 +1,6 @@
 # Image & Video Prompting Reference (Google Flow / Nano Banana / Veo)
 
-Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md). Describe this look affirmatively in image and video prompts.
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md). Convert illustrated, anime, and 2D-art references into fully realistic real-human photographic subjects as defined in [dossiers and scale](dossiers-and-scale.md#9-identity--element-lock-and-physique-lock). Never include labels, text overlays, UI, watermarks, moiré, digital fringing, or 2D/anime shading. Describe this look affirmatively in image and video prompts.
 
 For Mode B still-image prompts, requested horizontal multi-panel strips, or Mode C video / Google Flow prompts: load this file.
 
