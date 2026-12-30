@@ -1,0 +1,35 @@
+# Writing Skill
+
+First, load and follow [SKILL.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/SKILL.md). If the app does not support skills, use [COMPACT.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/COMPACT.md).
+
+## Docs
+
+- [SKILL.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/SKILL.md): Main writing skill.
+- [COMPACT.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/COMPACT.md): Single-file version to paste into any AI.
+
+## References
+
+- [dossiers-and-scale.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/dossiers-and-scale.md)
+- [scene-continuation.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/scene-continuation.md)
+- [mid-action-and-biomechanics.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/mid-action-and-biomechanics.md)
+- [camera-continuity-and-state-delta.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/camera-continuity-and-state-delta.md)
+- [image-and-video-prompts.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/image-and-video-prompts.md)
+- [term-banks.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/term-banks.md)
+- [attire-fabric-and-physics.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/attire-fabric-and-physics.md)
+- [real-world-constants.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/real-world-constants.md)
+
+## Templates
+
+- [screenplay-beat.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/templates/screenplay-beat.md)
+- [image-prompt-sequence.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/templates/image-prompt-sequence.md)
+- [video-flow-prompt.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/templates/video-flow-prompt.md)
+- [scene-handoff.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/templates/scene-handoff.md)
+
+## Examples
+
+- [screenplay-example.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/examples/screenplay-example.md)
+- [image-prompt-example.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/examples/image-prompt-example.md)
+- [video-flow-example.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/examples/video-flow-example.md)
+- [scene-handoff-example.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/examples/scene-handoff-example.md)
+- [baseline-snippets.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/examples/baseline-snippets.md)
+- [baseline-handling-examples.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/examples/baseline-handling-examples.md)

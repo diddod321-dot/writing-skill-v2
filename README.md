@@ -1,3 +1,7 @@
+This repository tells an AI how to write realistic screenplays, image prompts, and video prompts that stay consistent from one scene to the next.  
+Start here: [SKILL.md](SKILL.md)  
+No skill support? Paste [COMPACT.md](COMPACT.md)
+
 # writing-skill-v2
 
 A clean, portable rebuild of `writing-skill` for photorealistic, physically grounded third-person screenplays, scene panels, and image/video prompts (including Google Flow / Nano Banana / Veo).
@@ -23,6 +27,8 @@ Every scene, video clip, and image-prompt sequence ends with a **Scene Handoff**
 ```text
 writing-skill-v2/
 ├── README.md
+├── SKILL.md                                  # Root copy of skills/writing-skill/SKILL.md
+├── llms.txt                                  # Index for AI models
 ├── COMPACT.md                                # Single-file (<1,500 words) paste-in version
 ├── DECISIONS.md                              # Contradiction resolutions and defaults
 ├── AGENTS.md / CLAUDE.md / GEMINI.md         # Coding-agent pointers

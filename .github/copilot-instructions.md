@@ -1,3 +1,3 @@
 # GitHub Copilot Instructions
 
-Follow [`AGENTS.md`](../AGENTS.md) and load [`skills/writing-skill/SKILL.md`](../skills/writing-skill/SKILL.md) for screenplay, scene-panel, and image/video prompt tasks.
+First, load and follow [SKILL.md](../SKILL.md) (the repository's root SKILL.md) for screenplay, scene-panel, and image/video prompt tasks.
