@@ -1,0 +1,41 @@
+# Image & Video Prompting Reference (Google Flow / Nano Banana / Veo)
+
+Load this file when compiling Mode B still-image prompts, opt-in multi-panel strips/grids, or Mode C video / Google Flow prompts.
+
+## 1. Still-Image Architecture (Mode B)
+
+- **Default Layout — One Beat Per Landscape Frame:** Generate each action beat as an independent landscape frame (`16:9`, `3:2`, or `4:3`). Assemble multi-beat strips externally after each frame passes continuity checks.
+- **Opt-In Multi-Panel Layouts (Only When Requested):**
+  - *Borderless horizontal strip:* Edge-to-edge chronological left-to-right panels with zero gutters or borders. Keep framing wide enough to preserve horizontal staging room.
+  - *Balanced `2x2` grid:* Use when a single-pass 4-beat overview is needed with full horizontal room per panel.
+- **Immutable Locked Blocks:** Repeat `[1. OPTICS & CAMERA LOCK]`, `[2. PERSISTENT ENVIRONMENT & PROP MANIFEST]`, and `[3. CO-PLANAR SCALE & SUBJECT ANCHORS]` word-for-word across every beat; edit only `[4. BEAT ACTION & SIGHTLINES]`. Never omit an untouched background prop from Beat 2—omitted props vanish or teleport.
+- **Photographic Provenance Over Buzzwords:** Name a plausible real-world camera position, lens (`50–85mm`), aperture (`f/11–f/16`), and motivated physical light source instead of empty quality superlatives ("hyperrealistic," "masterpiece," "8k," "cinematic").
+- **Affirmative Language Only:** Never paste `AVOID:` walls or long "no X, never Y" lists into the rendered prompt—negations still activate banned tokens in attention. Describe only what is visibly present.
+
+## 2. Natural-Language Token Parsing
+
+Modern image/video engines (Nano Banana, Veo, Flow) parse full grammatical present-tense sentences rather than comma-separated tag soup:
+
+- **Front-Loaded Token Hierarchy:** Early tokens carry the strongest structural priority. Follow `[Cinematography] → [Subject] → [Action] → [Context] → [Lighting & Audio]`.
+- **Subject–Action–Object Binding:** Complete clauses bind attributes to the exact owner and limb ("her left palm presses flat against the ceramic mug rim while her right hand steadies on the countertop").
+- **Observable Pixels Only:** Translate internal states into visible cues (shoulder tension, narrowed gaze, parted lips) rather than unfilmable backstory ("she remembers yesterday's argument").
+- **Quoted Text & Speech:** Put exact short strings for visible signage or spoken dialogue in quotation marks so the model does not invent garbled text.
+- **Targeted Short Exclusions:** If an edit requires removing one specific artifact in an image editor, use a single brief targeted removal ("remove the stray cup on frame-right") paired with affirmative replacement of the hidden surface and cast shadow.
+
+## 3. Google Flow / Nano Banana / Veo Workflow (Mode C)
+
+1. **Build Still Masters First, Animate via Frames-to-Video:** Solve facial likeness, exact scale math, and room geometry in still mode (Nano Banana) first, then pass the verified still as the Start Frame in Frames-to-Video (Veo).
+2. **Prompt Only What Changes in Frames-to-Video:** Once the Start Frame locks identity, wardrobe, lighting, and room layout, do not re-describe faces or outfits in the video prompt—re-describing invites morphing. Restrict video text to motion path, force/speed, gaze shifts, camera movement, and sound.
+3. **Assign Explicit Roles & "Do-Not-Copy" Boundaries to `@Ingredients`:**
+   - Keep active references lean (2–3 per shot: e.g., subject + key prop/room) with consistent labels (`Reference 1`, `Reference 2`).
+   - *Appearance reference:* Pull exact face, build, proportions, and wardrobe; explicitly ignore its pose, framing, lighting, and background.
+   - *Story-continuation reference (prior beat):* Carry forward exact room, lighting, contact points, garment creases, momentum, and elapsed time; advance to a new action/pose.
+4. **Prevent Multi-Beat Quality Loss:**
+   - Draft and iterate at 1K–2K; branch beat variations in 1–2 hops directly from the sharpest approved master rather than re-feeding generated outputs over long chains. Upscale to 4K only on final selects.
+   - In SceneBuilder, continuous clip extensions hold facial likeness cleanly for ~3–4 extensions before drifting; cut to a fresh Start Frame past that point.
+   - Match camera elevation, lens feel, and lighting closely between Start and End keyframes in Frames-to-Video to avoid rubbery interpolation.
+5. **High Thinking & Shadow Masking (Stills):** Use higher reasoning/thinking modes for complex multi-object occlusion or strict scale math. When editing/removing an object on a still, mask both the object and its cast shadow/reflection.
+6. **Lock Light Exclusivity:** Pair the named in-scene key light with explicit exclusivity ("lit solely by the warm tungsten desk lamp on frame-left, with natural shadow falloff and no overhead fill") to prevent automatic flattering studio fill.
+7. **Clip Action Budget, Timestamps & Audio:**
+   - Limit each 4–8 second video clip to one primary kinetic arc, or segment explicitly with timestamps (`0:00–0:03 ...`, `0:03–0:06 ...`).
+   - Include concrete audio (`SFX:`, `Ambient:`, quoted dialogue) because joint audio-video parsing anchors physical impact timing (footsteps, fabric rustle, object taps).
