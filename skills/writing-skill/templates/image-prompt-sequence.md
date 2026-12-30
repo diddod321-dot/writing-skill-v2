@@ -2,11 +2,13 @@
 
 Filled example: `../examples/image-prompt-example.md`.
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.
+
 Keep Sections 1–3 word-for-word identical across every beat in the sequence. Edit only Section 4 per beat. Output affirmative observable details only—never include negative ban walls.
 
 ```text
 [1. OPTICS & CAMERA LOCK — IDENTICAL ACROSS ALL BEATS]
-Unedited candid naked-eye photograph shot on a [50mm / 70mm / 85mm] rectilinear prime lens at [f/11 / f/16] deep focus, with crisp, uniform edge-to-edge sharpness across foreground surface grain, subjects, 1:1 objects, and background architecture.
+Unedited candid naked-eye photograph of real materials, real human anatomy, and natural in-scene light, shot on a [50mm / 70mm / 85mm] rectilinear prime lens at [f/11 / f/16] deep focus, with crisp, uniform edge-to-edge sharpness across foreground surface grain, subjects, 1:1 objects, and background architecture.
 Fixed camera position: Positioned at [exact height/location] looking [exact viewing direction], maintaining the exact same 180-degree camera axis across every beat.
 Lighting: [Exact in-scene light sources, frame edge, color temperature, bounced spill, and uniform contact-shadow direction across all surfaces].
 

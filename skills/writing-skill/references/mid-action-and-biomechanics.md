@@ -1,5 +1,7 @@
 # Mid-Action Kinetics & Biomechanics Reference
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
+
 Load this file when authoring complex human movement, joint-chain turns or lifts, surface friction, force coupling, velocity parity, or grounded handling of small-scale adults.
 
 ## 1. Mandatory Causal Beat Chain
@@ -44,11 +46,11 @@ Never collapse multi-joint motion into one summary verb ("she turns," "he reache
 
 When a `1:1` adult lifts or holds a small-scale adult:
 
-- **Preferred Holds:**
+- **Required Holds When No Hold Is Specified:**
   - **Lateral wraparound torso hold:** Hand enters horizontally from the side, fingers encircling the midsection/lower ribcage with realistic soft-tissue and fabric compression, thumb bracing along the upper back or shoulder line.
   - **Upright waist/torso fist grip:** Single closed fist wrapping securely around the waist and lower ribcage from side/front with clear wrist/forearm load.
 - **Weighted Posture While Held:** Head tipped naturally off-center, uneven shoulder and arm drop (one arm braced on thumb/knuckle or hanging slack), staggered legs obeying gravity sag, and shifting pressure points.
-- **Banned Holds:** Baby/infant cradling (crook-of-arm supine hold, skull-support cradle), two-hand protective scooping, overhead claw holds around the head or neck, standing/perching on the back of a hand, counter-edge toddler-steadying poses, or rigid mannequin/action-figure suspension. A thumb-and-index torso or waist hold, including a lift from above, is allowed when the scene calls for direct one-handed handling (Section 9).
+- **Banned Holds:** Baby/infant cradling (crook-of-arm supine hold, skull-support cradle), two-hand protective scooping, overhead claw holds around the head or neck, standing/perching on the back of a hand, counter-edge toddler-steadying poses, or rigid mannequin/action-figure suspension. For direct one-handed handling called for by the scene, use a hold from Section 9, such as a thumb-and-index torso or waist hold.
 
 ## 7. Joint Limits, Balance, Gaze & Reflex Timing
 
@@ -66,7 +68,7 @@ When a `1:1` adult lifts or holds a small-scale adult:
 
 - **Face:** expressions are asymmetric. One brow or one mouth corner moves more than the other. A genuine squint compresses the lower eyelid. Iris size stays proportional to the eye opening. The jaw hinges downward and slightly back when it opens. Teeth sit behind the lips, not as a flat white strip. Ears stay between the brow and the base of the nose in profile.
 - **Hands:** palm pads flatten unevenly on a grip. Back-of-hand veins and tendons show under strain. Knuckles blanch as grip tightens. Fingernail beds whiten under tip load and refill pink on release. Finger webbing stretches when digits spread.
-- **Skin and living presence:** skin thickness varies by region. Pores, fine creases, and faint warmth at knuckles and ears stay visible. Hair grows from the scalp with stray hairs. Eyes are moist. Resting limbs keep slight muscle tone. Pressed flesh indents and may blanch. People at any scale show natural breathing and small shifts of posture.
+- **Skin and living presence:** skin thickness varies by region. Pores, fine creases, and faint warmth at knuckles and ears stay visible. Hair grows from the scalp with stray hairs. Eyes are moist. Resting limbs keep slight muscle tone. Under firm pressure, flesh indents and blanches. People at any scale show natural breathing and small shifts of posture.
 - **Fidgets:** pauses can include heel-to-heel rocking, cuff or strap adjustments, lip pressing, uneven shoulder drop, finger drumming, or a half-step before speaking. These stay small and uneven.
 - **Seated, kneeling, reclining:** the lower back settles into the backrest. Thighs flatten on hard seats. Seated feet reach the floor on a standard chair unless the seat is high. Elbows rest on armrests. A reclining head sinks into the pillow. Kneeling loads the kneecap, shin, and flexed toes.
 - **Footwear:** soles compress slightly on hard floors and sink into carpet. The toe box creases when the heel lifts. Shoe collars hug the ankle. Lived-in soles pick up dust and scuffs. Shoe size matches the wearer's height. Bare feet show a midfoot arch and toe spread under standing weight.
@@ -80,7 +82,7 @@ When a `1:1` adult lifts or holds a small-scale adult:
 
 Keep the default holds in Section 6 when the user does not specify a hold: side-entry wraparound torso hold, or upright waist/torso fist grip.
 
-When the scene calls for direct one-handed handling, these holds from the extension are also allowed:
+For direct one-handed handling called for by the scene, use one of these holds:
 
 - **Thumb-and-index torso or waist hold:** thumb pad and index fingertip close on opposite sides of the ribcage or waist, including a lift from above, with slight tissue and fabric compression. The held person braces against the enclosing thumb.
 - **Three-jaw hold:** thumb, index, and middle fingertips close around the shoulders or upper torso to lift, rotate, or set the person down.
@@ -90,7 +92,7 @@ When the scene calls for direct one-handed handling, these holds from the extens
 - **Thumb-pad nudge:** the opposite thumb pushes lightly on one shoulder or hip to turn them, with a weight shift and foot pivot.
 - **Wrist bridge:** the back of the wrist rests flush against a table edge, book spine, or armrest so the person can step across. This is a bridge, not a standing perch on the back of the hand.
 
-Still never use baby-style cradling, two-hand protective scooping, cupped double-palm cradling against the chest, overhead claw holds around the head or neck, standing on the back of a hand, or stiff doll-like suspension.
+Never use baby-style cradling, two-hand protective scooping, cupped double-palm cradling against the chest, overhead claw holds around the head or neck, standing on the back of a hand, or stiff doll-like suspension.
 
 **Live handling:** one side carries more weight. Finger pressure is uneven. Hips and shoulders tilt. Legs stagger. The held person braces, shifts balance, breathes, and reacts. Fabric lags and tissue yields. Clearly separate standing support from a lifted hold. Keep scale, limb thickness, and reach unchanged during the hold.
 

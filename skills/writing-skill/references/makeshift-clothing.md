@@ -1,5 +1,7 @@
 # Makeshift / Improvised Clothing
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
+
 Use this file when a character wears clothing made from household or found materials.
 
 ## Construction

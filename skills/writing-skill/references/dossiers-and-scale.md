@@ -1,6 +1,8 @@
 # Character Dossiers & Scale Reference
 
-Load this file when establishing character dossiers, verifying canonical `1:7.5` adult proportions, or anchoring `6.0 in`–`12.0 in` subjects against `1:1` real-world landmarks.
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
+
+For character dossiers, canonical `1:7.5` adult proportions, or anchoring `6.0 in`–`12.0 in` subjects against `1:1` real-world landmarks: load this file.
 
 ## 1. Character Dossier Requirements
 
@@ -57,7 +59,7 @@ Use these co-planar height comparisons to anchor altered-scale subjects visually
 
 ## 5. Additional Dossier Fields (from the extension)
 
-Add these to each dossier when they are known or can be locked as assumptions. Carry them unchanged.
+Add every field below to each fictional character's dossier, marking assumed values `(assumed)`. For public figures, add only fields supported under Section 8. Carry all fields unchanged.
 
 - **Identity marks:** moles, freckles, dimples, and scars, each with the anatomical side and spot. They stay on that same side across angles and beats.
 - **Face lock:** cheekbone prominence, brow ridge, nose bridge, jawline angle, eyebrow density, hairline contour, ear shape, lip thickness, and tooth-arch proportions.
@@ -76,7 +78,7 @@ Add these to each dossier when they are known or can be locked as assumptions. C
 - **Canon adult proportions:** adult limb-to-torso ratios, joint spacing, and shoulder-to-hip geometry stay the same at every scale. Completed target scale stays fixed from the first beat unless the user explicitly asks for a growth or shrink beat.
 - **Identity persistence:** facial bone landmarks, age-matched skin texture, and identity marks do not smooth, wander, or flip sides between panels. Distinct people keep distinct builds; do not average them toward a stock silhouette.
 - **Uniqueness:** one named person appears once in a frame. Exactly two arms, two hands, two legs, and five digits per hand. Each person has their own expression, posture, weight, and gesture timing. No cloned bystanders.
-- **Scale contrast:** prove a large size difference with shared-plane contact and geometry. When the smaller subject looks up, the camera may sit at that subject's true eye height and look upward, with the larger form's overhead shadow falling across them. Keep both scales in one shared room atmosphere, light temperature, and focus. Do not fake size with forced perspective, optical overlap, or a tilt-shift miniature look.
+- **Scale contrast:** prove a large size difference with shared-plane contact and geometry. When the smaller subject looks up, set the camera at that subject's true eye height and tilt it upward, showing the larger form's overhead shadow falling across them. Keep both scales in one shared room atmosphere, light temperature, and focus. Do not fake size with forced perspective, optical overlap, or a tilt-shift miniature look.
 - **Requested details stay intact:** keep every requested height, size ratio, scale contrast, build, and measurement as given. Do not average builds or shrink a stated height contrast toward ordinary dimensions. Finish foreground, midground, and background as a complete real room, not a blank or unfinished backdrop.
 - **Pocket-object anchors:** coins, cards, batteries, and cans keep their real size beside fingertips. A coin or card resting on a table casts a razor-thin contact shadow, not a floating gap. Upright cans keep cylindrical perspective, not a flat top-down lid.
 
@@ -108,7 +110,7 @@ When a real public figure is named, research that person before writing the doss
 
 - **Documented details only:** Use verified, publicly documented details: official or reliably reported height, hair color and style, eye color, distinctive features, and typical look for the era or event mentioned.
 - **Name and likeness:** Use the full given and family name. Keep true facial likeness, characteristic expressions, posture, and mannerisms supported by those sources.
-- **Sources:** Prefer primary sources and reputable reporting. If sources disagree, use the most reliable one and note the reported range in the dossier, for example: height 5'9" (reported range 5'9"–5'10").
+- **Sources:** Use primary sources; without primary sources, use reputable reporting. If sources disagree, use the most reliable one and note the reported range in the dossier, for example: height 5'9" (reported range 5'9"–5'10").
 - **Missing details:** Do not invent or estimate details that are not reliably published, such as private body measurements, weight, or undocumented facial details. Write the field as (unverified) or leave it out. This section takes precedence over filling missing details with (assumed) values and over deriving individual body measurements from canonical ratios.
 - **No web search:** Use only well-established facts. Mark anything uncertain as (unverified).
 - **Lock and scale:** Lock the verified details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale only documented measurements; leave undocumented ones as (unverified) or omitted. Update hair and clothing for a documented different era or event, or through an on-screen action.

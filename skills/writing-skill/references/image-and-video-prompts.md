@@ -1,13 +1,15 @@
 # Image & Video Prompting Reference (Google Flow / Nano Banana / Veo)
 
-Load this file when compiling Mode B still-image prompts, opt-in multi-panel strips/grids, or Mode C video / Google Flow prompts.
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md). Describe this look affirmatively in image and video prompts.
+
+For Mode B still-image prompts, requested multi-panel strips/grids, or Mode C video / Google Flow prompts: load this file.
 
 ## 1. Still-Image Architecture (Mode B)
 
 - **Default Layout — One Beat Per Landscape Frame:** Generate each action beat as an independent landscape frame (`16:9`, `3:2`, or `4:3`). Assemble multi-beat strips externally after each frame passes continuity checks.
 - **Opt-In Multi-Panel Layouts (Only When Requested):**
   - *Borderless horizontal strip:* Edge-to-edge chronological left-to-right panels with zero gutters or borders. Keep framing wide enough to preserve horizontal staging room.
-  - *Balanced `2x2` grid:* Use when a single-pass 4-beat overview is needed with full horizontal room per panel.
+  - *Balanced `2x2` grid:* Use only when the user requests a grid; give each of the four panels full horizontal room.
 - **Immutable Locked Blocks:** Repeat `[1. OPTICS & CAMERA LOCK]`, `[2. PERSISTENT ENVIRONMENT & PROP MANIFEST]`, and `[3. CO-PLANAR SCALE & SUBJECT ANCHORS]` word-for-word across every beat; edit only `[4. BEAT ACTION & SIGHTLINES]`. Never omit an untouched background prop from Beat 2—omitted props vanish or teleport.
 - **Photographic Provenance Over Buzzwords:** Name a plausible real-world camera position, lens (`50–85mm`), aperture (`f/11–f/16`), and motivated physical light source instead of empty quality superlatives ("hyperrealistic," "masterpiece," "8k," "cinematic").
 - **Affirmative Language Only:** Never paste `AVOID:` walls or long "no X, never Y" lists into the rendered prompt—negations still activate banned tokens in attention. Describe only what is visibly present.

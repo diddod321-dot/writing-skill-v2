@@ -1,5 +1,7 @@
 # Craft Term Banks (HAVE / AVOID)
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
+
 Load this file to pick concrete physical-craft phrasing (**HAVE**) or to run a silent quality audit against common visual and prose failure modes (**AVOID**).
 
 **Rule:** Use HAVE terms as concrete visible facts inside prose and prompts. Keep AVOID terms strictly inside your silent pre-flight audit—never paste AVOID lists into rendered image or video prompts.
@@ -37,7 +39,7 @@ Load this file to pick concrete physical-craft phrasing (**HAVE**) or to run a s
 ## AVOID TERMS (Silent Audit Failure Modes)
 
 ### 1. Optics, Rendering & Style Breakers
-- 3D/CGI/game-engine/DAZ/SFM render look · painting, drawing, comic-book, or digital-art aesthetics · macro lens, tilt-shift, miniature bokeh, diorama, or toy-like rendering · ultra-wide (<24mm) or fisheye perspective warping · fake HDR tone-mapping · beauty-filter skin smoothing · glossy commercial/stock/catalog polish · unrequested film-stock presets or heavy color LUTs · phantom directionless overhead fill · floating cutout lighting · blank studio-sweep backdrops
+- 3D/CGI/game-engine/DAZ/SFM render look · painting, drawing, comic-book, or digital-art aesthetics · macro lens, tilt-shift, miniature bokeh, diorama, or toy-like rendering · ultra-wide (<24mm) or fisheye perspective warping · fake HDR tone-mapping · beauty-filter skin smoothing · glossy commercial/stock/catalog polish · film-stock presets or color LUTs · phantom directionless overhead fill · floating cutout lighting · blank studio-sweep backdrops
 
 ### 2. Scale & Proportion Breakers
 - scale drift or silent mid-sequence resizing · scale conforming / auto-normalization · mixed unscripted scale factors equalizing distinct heights · resized 1:1 furniture, props, or architecture · stumpy, chibi, doll-joint, porcelain-skin, or childlike proportions on adults · inflated hands, swollen extremities, or rubber-stretched limbs bridging gaps · perspective-cheating scale distortion · unanchored eyeballed sizing · derived scaled weight with no baseline weight

@@ -1,8 +1,10 @@
-# Verified Real-World Constants (Optional Reference Anchors)
+# Verified Real-World Constants (Reference Anchors)
 
-Load this file when a scene needs a checkable real-world size, timing, or material value. Every object, fixture, and constant here is an **optional reference anchor**. Use one only when that object is already in the scene or the user asks for it. Never add these objects just to show scale.
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
 
-Prefer actual finished dimensions over nominal trade labels (a dressed 2×4 is 1.5 × 3.5 in). Keep one anchor per comparison, and keep the same inch-to-object ratio across beats.
+For a checkable real-world size, timing, or material value: load this file. Use these constants for every listed object, fixture, or value already in the scene, and when the user asks for them. Never add these objects just to show scale.
+
+Always use actual finished dimensions instead of nominal trade labels (a dressed 2×4 is 1.5 × 3.5 in). Keep one anchor per comparison, and keep the same inch-to-object ratio across beats.
 
 ## Units, Currency & Handheld Standards
 

@@ -1,5 +1,7 @@
 # Scene Continuation & Flow Continuity
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
+
 Use [the Scene Handoff template](../templates/scene-handoff.md). These rules apply to all three modes.
 
 ## 1. Writing the handoff
@@ -16,10 +18,10 @@ Use [the Scene Handoff template](../templates/scene-handoff.md). These rules app
 
 1. Use the pasted Scene Handoff. If the user only says "continue", use the latest Scene Handoff in the current conversation. If none exists, use the final state of the latest scene in this conversation. If there is no previous scene at all, ask the user to paste the Scene Handoff.
 2. Re-lock the dossiers and room from the handoff. Copy its locked lines into the new scene. Do not choose new ages, heights, clothes, or room details.
-3. Keep the previous mode unless the user names a different one. A continuation may switch modes; the state stays the same.
+3. Keep the previous mode unless the user names a different one. When the user names a different mode, switch to it and keep the state unchanged.
 4. The first new beat starts exactly where **Last Action in Progress** stopped. Do not recap or repeat the previous action. In Mode A, keep the normal screenplay layout (title, fixed sub-heading line, `FADE IN:`, scene heading, locked room and dossiers) and continue the beat numbering from the previous scene.
 5. Keep continuous time. The first new beat's time delta is the time since the previous scene ended. For a video clip, the clip's own timestamps restart at `0:00`, while the clock and total elapsed time keep running.
-6. Never reset or contradict the handoff. Only a new explicit instruction from the user can change a recorded fact. If the user explicitly asks for a new location, time jump, camera angle, or outfit, show that change as a clear transition or action, and keep every other recorded fact.
+6. Never reset or contradict the handoff. Change a recorded fact only when the user gives a new explicit instruction. If the user explicitly asks for a new location, time jump, camera angle, or outfit, show that change as a clear transition or action, and keep every other recorded fact.
 7. If a user supplies the actual last frame or describes it and it differs from the written handoff, use the actual frame for the visible state that the user confirms, record the correction, and keep the handoff for anything off-screen. Without a confirmed correction, the written handoff wins.
 8. End the new scene or clip with a new, updated Scene Handoff.
 
@@ -34,9 +36,9 @@ Google Flow names checked against Google's help pages [Create videos in Google F
 3. **Choosing between Frames and Ingredients:** For a continuation with a usable ending frame, use Frames so the clip starts in the exact pose. If the selected Flow model also accepts ingredients with that start frame, add the same character references; otherwise check the ending frame against the original character references first. If appearance has drifted in the ending frame, regenerate a corrected start frame as a still from the original character references. Use Ingredients when no previous ending frame exists.
 4. **Repeat locked text:** Every clip's prompt contains the same compact **Locked Continuity** line: characters with scale, current clothing and hair; room and fixed props; lighting. Copy it word for word from the previous clip. Change its wording only when a scripted action changed that fact, and then keep the new wording for following clips. The remaining action lines describe motion.
 5. **Same aspect ratio and camera:** Set the same **Aspect ratio** in Flow's video preferences for every clip. Keep the same camera position, lens, height, direction, and 180-degree side unless the user explicitly asks for a change.
-6. **One change per clip:** Plan one main change for each clip and name it in the setup block. Supporting body motion and the natural consequences of that change are part of it. Put a requested camera change in its own clip when possible.
+6. **One change per clip:** Plan one main change for each clip and name it in the setup block. Supporting body motion and the natural consequences of that change are part of it. Put every requested camera change in its own clip.
 7. **Short clips:** Keep clips to 4–8 seconds, matching the duration options the tool offers under **Generation length**. Split longer actions into several clips, each with its own handoff.
-8. **Assembly:** Flow's **Scenebuilder** can arrange clips in sequence. If the user needs a smoother join, they can trim the repeated boundary frame; do not require it.
+8. **Assembly:** When assembling Flow clips, use **Scenebuilder** to arrange them in sequence. When the user requests a smoother join, specify trimming the repeated boundary frame; never require that trim otherwise.
 
 ### Fallbacks
 
@@ -45,8 +47,9 @@ Google Flow names checked against Google's help pages [Create videos in Google F
 | No reference images or Ingredients | Paste the full locked character, room, and lighting text into every prompt, word for word. |
 | No start frame and no Extend | Begin the action section with the exact starting pose, facing, hands, and last action from the Scene Handoff, then continue that action. |
 | No start frame, but reference images exist | Use the same reference images and add the exact starting state in text. |
-| Still-image tool | Reuse the same character reference images and the previous final image as a reference if supported; otherwise repeat the locked text and starting state. |
-| No voice or other optional feature | Keep sound and dialogue as text in the prompt. |
+| Still-image tool with reference images | Reuse the same character reference images and the previous final image as a reference. |
+| Still-image tool without reference images | Repeat the locked text and starting state. |
+| No voice or other tool feature | Keep sound and dialogue as text in the prompt. |
 
 ## 4. Image sequences across a handoff
 

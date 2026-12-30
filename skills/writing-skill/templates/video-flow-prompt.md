@@ -2,6 +2,8 @@
 
 Filled example: `../examples/video-flow-example.md`.
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.
+
 Output the setup block separately from the generation prompt. Only the generation prompt is pasted into the tool. For a continuation, the next clip starts from the previous [Scene Handoff](scene-handoff.md).
 
 ```text
@@ -14,12 +16,12 @@ Output the setup block separately from the generation prompt. Only the generatio
 ```
 
 ```text
-[REFERENCES / @INGREDIENTS BINDING (if applicable)]
+[REFERENCES / @INGREDIENTS BINDING]
 - Reference 1 (Start Frame / Continuation): Carry forward exact room, lighting, contact points, garment creases, and locked scale; advance directly into the motion below.
-- Reference 2 (Appearance only, if needed): Pull facial likeness and wardrobe fit only; ignore its pose, framing, lighting, and background.
+- Reference 2 (Appearance only; include when the prompt uses a second reference): Pull facial likeness and wardrobe fit only; ignore its pose, framing, lighting, and background.
 
 [CINEMATOGRAPHY]
-[Camera elevation & shot type, e.g., eye-level medium close-up at smallest subject height], [50mm / 70mm rectilinear lens, f/11 deep focus], [static locked camera OR slow motivated lateral tracking move].
+[Unedited naked-eye reality with real materials and natural in-scene light; camera elevation & shot type, e.g., eye-level medium close-up at smallest subject height], [50mm / 70mm rectilinear lens, f/11 deep focus], [static locked camera OR slow motivated lateral tracking move].
 
 [LOCKED CONTINUITY — COPY WORD FOR WORD EVERY CLIP]
 [Characters with scale and current clothing/hair | room and fixed props | lighting.]

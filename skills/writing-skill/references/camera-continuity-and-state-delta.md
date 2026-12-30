@@ -1,6 +1,6 @@
 # Camera, Continuity & State-Delta Reference
 
-Load this file when planning multi-beat camera progressions, 180-degree axis cuts, 3D sightline vectors, or multi-scene continuity ledgers.
+For multi-beat camera progressions, 180-degree axis cuts, 3D sightline vectors, or multi-scene continuity ledgers: load this file.
 
 ## 1. Plain Screen-Space Blocking
 
@@ -16,7 +16,7 @@ Eliminate vague staging words ("nearby," "looks over," "new angle") and raw math
 - **Subject-Height Proximity:** Position the lens at the smallest active subject's eye or body height (never a pulled-back high overview that turns subjects into tiny dots), filling ~80–90% of vertical frame height when framing full body while `1:1` architecture crops naturally at frame edges.
 - **Rectilinear Lens Defaults:**
   - **Default:** `50mm–85mm` standard/short-telephoto rectilinear prime (compression-neutral; preserves true relative scale across focal planes).
-  - **Opt-in close wide:** `24mm–35mm` rectilinear only when explicitly needed for tight oblique depth with zero foreground warping.
+  - **Close wide:** Use `24mm–35mm` rectilinear only when the user requests it, for tight oblique depth with zero foreground warping.
   - **Tight detail:** `85mm–135mm` rectilinear for close physical inserts.
   - **Banned:** `<24mm` ultra-wide, fisheye, macro lenses, tilt-shift, Dutch tilts, and artificial shallow-DOF bokeh.
 - **Deep-Focus Optical Spec:** Lock `f/11–f/16` deep focus with crisp edge-to-edge sharpness across foreground surface grain, subjects, `1:1` landmarks, and background room architecture.
@@ -40,7 +40,7 @@ Use positive geometry (e.g., "three-quarter rear view facing screen-left") rathe
 - Lock walls, doors, windows, fixtures, stationary objects, and light sources once per scene.
 - Name the physical in-scene light source, its frame edge, quality (hard/soft), color temperature, bounced surface spill, and uniform cast-shadow direction.
 - Ground every subject with crisp contact shadows directly under load-bearing feet, hands, and compressed surfaces so subjects integrate into one optical plane rather than looking pasted on.
-- Default to unedited naked-eye optics; apply film-stock emulation (e.g., Kodak Portra 800) only if explicitly requested.
+- Use lifelike, raw, unedited naked-eye reality in every output: real physics, materials, light, and human anatomy as seen by a person in the room. Never use stylized, illustrated, animated, cartoon, anime, painterly, CGI/3D-render, fantasy-glow, cinematic color grading, filters, LUTs, film-stock emulation, beauty retouching, or surreal/abstract treatment.
 
 ## 5. Beat-to-Beat State-Delta Carry-Forward Ledger
 
@@ -76,7 +76,7 @@ Never reset a character to a neutral stance, swap load-bearing feet without a st
 - Steam from hot drinks rises briefly and fades.
 - Two adults passing in a tight doorway or hallway angle their shoulders. A push or bump moves both bodies. Close contact keeps distinct cloth and skin boundaries. A handoff needs both people to close the distance or lean in. Seated people keep elbow and knee clearance. Speakers look at the other person's real eye height, angled toward them rather than toward the lens. Conversation distance matches the relationship.
 - Expressions stay restrained: a slight brow knit, lip part, or jaw set, not a cartoon gasp. Gaze goes to the contact or the other person.
-- Surfaces hold a few purposeful objects with room around feet and contact points. Avoid clutter piles that hide footing.
+- Surfaces hold a few purposeful objects with room around feet and contact points. Never add clutter piles that hide footing.
 - Tile grout, brick courses, and floorboards follow perspective. Wood grain runs lengthwise and breaks at joints. Corners, jambs, and mullions stay plumb. Carpet, tile, and wood meet at a threshold.
 - Visible signs, labels, and screens use real-language lettering, follow the surface angle, and soften with distance. Text reverses only inside a real mirror.
 
@@ -91,13 +91,13 @@ Never reset a character to a neutral stance, swap load-bearing feet without a st
 - **Outdoors:** sun angle and shadow direction stay steady across short consecutive beats. Wind moves grass, leaves, hair, hems, and rain one way. Overcast light softens shadows. Rain darkens pavement and leaves dry patches under eaves and cars. Snow takes footprints. Distance haze softens only far horizons.
 - **Interior fixtures:** open lamp shades throw cones of light on walls and ceilings. Two lamps make overlapping shadows. Screens tint only nearby faces in dim rooms. Blind and mullion shadows stay parallel. Unlit undersides stay dim.
 - **Vehicles:** the steering wheel stays on the same side. A three-point belt runs from the upper pillar across the collarbone to the hip without cutting through coats. Cabin headroom matches a real car. Outside scenery matches parked or moving. Mirrors reverse the rear view. Hands meet the wheel and shifter.
-- **Candid framing:** subjects can sit off-center. Keep verticals plumb. Highlights roll off without bloom. Leave under-eye shadows, skin-tone patchiness, and flyaway hairs. In image sequences, keep one camera and axis during one continuous moment. Across panels separated by real elapsed minutes, the angle may change if it shows new information; then restate screen-left and screen-right.
+- **Candid framing:** place subjects off-center when framing a candid shot. Keep verticals plumb. Highlights roll off without bloom. Leave under-eye shadows, skin-tone patchiness, and flyaway hairs. In image sequences, keep one camera and axis during one continuous moment. Across panels separated by real elapsed minutes, change the angle only to show new information; after any change, restate screen-left and screen-right.
 - **Tonal stability:** skin value relative to walls and clothes stays steady. Do not swing contrast or saturation between panels. Keep natural muted saturation.
-- **Depth of field:** the default stays `f/11–f/16` deep focus. Small foreground objects may show only the mild softness of natural viewing distance, never a tilt-shift or miniature blur band.
+- **Depth of field:** the default stays `f/11–f/16` deep focus. Limit softness on small foreground objects to natural viewing distance; never use a tilt-shift or miniature blur band.
 
 ## 9. Extra State-Delta Fields
 
-Carry these forward with the existing ledger when they apply:
+Carry every applicable field below forward with the existing ledger:
 
 - Clock or elapsed-time reading
 - Door, drawer, and cabinet angles

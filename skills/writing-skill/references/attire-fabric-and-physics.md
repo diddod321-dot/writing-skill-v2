@@ -1,14 +1,16 @@
 # Attire, Fabric, Hair & Physical Continuity
 
-Load this file when clothing, hair, footwear, bags, or object and surface physics matter to the scene. These rules are part of the writing skill and always apply together with `SKILL.md`.
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of [SKILL.md](../SKILL.md).
+
+For scenes involving clothing, hair, footwear, bags, or object and surface physics: load this file. These rules are part of the writing skill and always apply together with `SKILL.md`.
 
 ## 1. Attire Lock
 
 - Render the scripted garment list as given: cut, hem, neckline, fabric weave and weight, matte or sheen finish, color, print, straps, knots, buttons, zippers, seams, fit tension, and coverage boundaries.
-- Do not silently add, remove, recolor, restyle, lengthen, layer, or reset attire between beats unless an on-screen physical action causes the change.
+- Never add, remove, recolor, restyle, lengthen, layer, or reset attire between beats unless an on-screen physical action causes the change.
 - Carry displacement, creases, dampness, and wear forward. Creases do not heal themselves. Dampness does not vanish. Outfits do not reset.
 - A wearer's own clothing scales in thickness with the wearer. Improvised clothing made from found household material keeps the source material's original thickness and weave; see [Makeshift / Improvised Clothing](makeshift-clothing.md).
-- Avoid vague labels such as "casual wear," "a shirt," "dark," or "sneakers" when the cut, fabric, color, sole, and closure can be named. Pin hem and sleeve length to an anatomical landmark.
+- Name each garment's cut, fabric, and color, and each shoe's sole and closure; never use vague labels such as "casual wear," "a shirt," "dark," or "sneakers". Pin hem and sleeve length to an anatomical landmark.
 
 ## 2. Fabric, Seams & Hardware
 

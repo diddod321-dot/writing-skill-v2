@@ -1,5 +1,7 @@
 # Template: Screenplay Scene (Mode A)
 
+Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.
+
 This keeps the layout of the original "Naked-Eye Reality Screenplay Template" and fills each beat with the 6-field schema. Fill every bracketed field with concrete, scene-specific facts. Mark values the user did not give as `(assumed)`, except for real public figures as noted below. Remove all brackets before outputting. Filled example: `../examples/screenplay-example.md`.
 
 ```text

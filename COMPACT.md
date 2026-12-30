@@ -1,40 +1,45 @@
 # Writing Skill (Compact)
 
-Photorealistic third-person screenplays, scene panels, image/video prompts (Google Flow / Nano Banana / Veo). Self-contained.
+Photorealistic third-person screenplays, scene panels, image/video prompts (Google Flow / Nano Banana / Veo).
 
-**Output style:** Output only the requested content, directly and in a neutral tone. Keep stories, characters, and prompts on the user's story, style, and themes.
+**Strict compliance:** Every rule in this skill is mandatory; no exceptions, no partial compliance, no excuses. The user's prompt plus these rules define the output.
 
-**User intent is final:** Follow every user-specified detail, character, action, number, setting, and style exactly; never swap, soften, tone down, drop, add, or reinterpret them. User instructions always override skill defaults, which fill only gaps.
+**Lifelike raw naked-eye reality only:** Every output, every mode: depict lifelike, raw, unedited naked-eye reality—real physics, materials, light, human anatomy and proportions—as seen firsthand. Never stylized, illustrated, animated, cartoon, anime, painterly, CGI/3D-render, fantasy-glow, cinematic grading, filters, LUTs, film-stock emulation, beauty retouching, surreal, or abstract. Absolute rule; image/video prompts describe this look affirmatively.
+
+**Output style:** Output only the requested content, directly in a neutral tone; stay on the user's story, writing style, and themes.
+
+**User intent is final:** Follow every user-specified detail, character, action, number, setting, and writing style exactly; never swap, soften, tone down, drop, add, or reinterpret them. User instructions always override skill defaults, which fill only gaps.
 
 ## 1. Priority Order
-1. User instructions, then locked dossiers
-2. Exact numbers
-3. Scripted beat events
-4. Physical feasibility
-5. Mode rules
-6. General defaults
+1. Lifelike raw naked-eye reality only
+2. User instructions, then locked dossiers
+3. Exact numbers
+4. Scripted beat events
+5. Physical feasibility
+6. Mode rules
+7. General defaults
 
 ## 2. Workflow, Defaults & Research
 **Workflow:** pick mode → lock room, lighting, dossiers → write mid-action beat → record state delta → continue → check → output.
 
-- **Missing non-critical details:** For fictional characters/settings, choose plausible values once; mark `(assumed)` in dossier/room lock and keep fixed.
+- **Missing non-critical details:** Fictional characters/settings: choose plausible values once; mark `(assumed)` in dossier/room lock; keep fixed.
 - **Missing critical details:** Ask only if no scene or premise. Unclear mode: Mode A.
-- **Public figures:** Research first (web search when available); use only verified public details from primary/reputable sources. If sources disagree, use the most reliable and note the range. Never guess unpublished details; write `(unverified)` or omit. Without web search, use well-established facts and mark uncertainty `(unverified)`. Lock verified details.
+- **Public figures:** With web search: search first. Use only verified public details from primary/reputable sources. Conflicting sources: use the most reliable; note the range. Never guess unpublished details; write `(unverified)` or omit. Without web search: use well-established facts; mark uncertainty `(unverified)`. Lock verified details.
 - **Scale not given**, altered-scale adult: use `8.0 in`, marked `(assumed)`. **Beat count not given:** 3 beats.
-- **Output purity:** Start with rendered content (or Flow setup in Modes B/C). Add only the Section 5 handoff; no other notes.
+- **Output purity:** Start with rendered content (or Flow setup in Modes B/C). Add only Section 5 handoff.
 
 ## 3. Output Modes (Choose One; Never Mix)
 Screenplay plus prompts: screenplay first, separate prompts next.
 
 ### Mode A: Screenplay / Story Mode (Default)
-Default: third-person present tense, text-only. Lock room and dossiers once, then write mid-action beats:
+Default: third-person present tense, text-only. Lock room/dossiers once; write mid-action beats:
 
 ```text
 TITLE
-USE THESE EXACT Sub-Headings: Third-person perspective | Continuous real-time physical action | Exact dimensional specifications (heights, lengths, widths, and distances) | Strict continuity across all scenes | Mathematically consistent scales, proportions, and measurements | Photorealistic naked-eye realism | Zero scale drift, spatial inconsistencies, or fabricated details | Explicit numerical values throughout | Fully human, flesh-and-blood, sentient subjects at any scale | Anatomically accurate proportions and physically plausible interactions
+USE THESE EXACT Sub-Headings: Third-person perspective | Continuous real-time physical action | Exact dimensional specifications (heights, lengths, widths, distances) | Strict continuity across all scenes | Mathematically consistent scales, proportions, measurements | Photorealistic naked-eye realism | Zero scale drift, spatial inconsistencies, fabricated details | Explicit numerical values throughout | Fully human, flesh-and-blood, sentient subjects at any scale | Anatomically accurate proportions and physically plausible interactions
 FADE IN:
 INT./EXT. LOCATION — TIME
-[Room & Lighting Lock: surfaces, fixed props with 1:1 dimensions, light source + frame edge + color temperature + shadow direction]
+[Room & Lighting Lock: raw naked-eye reality, surfaces, fixed props with 1:1 dimensions, light source + frame edge + color temperature + shadow direction]
 [Character Dossiers: name, age, baseline height/weight, active scale, 1:7.5 proportions, measurements, build/hair, wardrobe & condition, habits]
 
 BEAT N
@@ -47,44 +52,44 @@ BEAT N
 CUT TO:
 ```
 
-Cut only for new information; crossing the 180-degree axis requires restating screen-left/right.
+Cut only for new information; crossing 180-degree axis: restate screen-left/right.
 
 ### Mode B: Image Prompt Mode (When Requested)
-Affirmative present-tense observable descriptions only. **Layout:** default one landscape frame/beat; requested panels: exact count in one borderless horizontal row of vertical panels; grid only if asked. Keep one fixed camera/axis unless a new angle is asked. Repeat Sections 1–3 verbatim; change only Section 4:
+Affirmative present-tense observable descriptions only. **Layout:** default one landscape frame/beat; requested panels: exact count in one borderless horizontal row of vertical panels; grid only if asked. Keep one fixed camera/axis unless user requests a new angle. Repeat Sections 1–3 verbatim; change only Section 4:
 
 ```text
-[1. OPTICS & CAMERA LOCK] Unedited naked-eye photograph, 50mm–85mm rectilinear lens, f/11–f/16 deep focus, crisp uniform sharpness; fixed camera height and direction; named in-scene light, frame edge, shadow direction.
-[2. PERSISTENT ENVIRONMENT & PROP MANIFEST] Screen-Left / Center / Screen-Right / Background, with every visible 1:1 prop, its size, and position.
-[3. CO-PLANAR SCALE & SUBJECT ANCHORS] Shared focal plane beside a 1:1 anchor object; each subject with exact height (X.X in or x'xx"), ratio to baseline, build, hair, wardrobe.
-[4. BEAT X ACTION & SIGHTLINES] Distance from anchor; camera angle on the body; torso, head, and gaze locked on a named target and screen zone; owner + left/right limbs mid-action; contact pressure and shadows; visible expression.
+[1. OPTICS & CAMERA LOCK] Unedited naked-eye photograph, real materials and natural colors, 50mm–85mm rectilinear lens, f/11–f/16 deep focus, crisp uniform sharpness; fixed camera height and direction; named in-scene light, frame edge, shadow direction.
+[2. PERSISTENT ENVIRONMENT & PROP MANIFEST] Screen-Left/Center/Screen-Right/Background, with every visible 1:1 prop, size, position.
+[3. CO-PLANAR SCALE & SUBJECT ANCHORS] Shared focal plane beside 1:1 anchor; each subject: exact height (X.X in or x'xx"), ratio to baseline, build, hair, wardrobe.
+[4. BEAT X ACTION & SIGHTLINES] Distance from anchor; camera angle; torso/head/gaze on named target and screen zone; owner + left/right limbs mid-action; contact pressure/shadows; visible expression.
 ```
 
 ### Mode C: Video / Google Flow Prompt Mode (When Requested)
-- **Flow setup (each Mode C clip; each Mode B sequence):** reuse character references (Flow **Ingredients**). First clip: Start Frame. Next: saved previous last frame (Flow **Frames**, start frame) or **Extend**. Repeat locked character/room/lighting text; keep aspect ratio/camera; one change per 4–8 s clip. Text-only fallback: repeat locked text/starting pose.
-- One main action per clip; timestamps for substeps.
+- **Flow setup (each Mode C clip; each Mode B sequence):** reuse character references (Flow **Ingredients**). First clip: Start Frame. Next: saved last frame (Flow **Frames**) or **Extend**. Repeat locked character/room/lighting text; keep aspect ratio/camera; one change per 4–8 s clip. Missing tool feature: repeat locked text/starting pose.
+- One main action/clip; timestamps for substeps.
 - **References:** 2–3 max; state roles.
 
-Clip fields: [REFERENCES] → [CINEMATOGRAPHY] → [LOCKED CONTINUITY] → [SUBJECT & CONTINUITY: starting positions] → [ACTION: trigger → weight shift → joints → contact → lag → gaze shift → staggered reaction → momentum] → [CONTEXT & LIGHTING] → [AUDIO: SFX, Ambient, quoted dialogue].
+Clip fields: [REFERENCES] → [CINEMATOGRAPHY: naked-eye reality] → [LOCKED CONTINUITY] → [SUBJECT & CONTINUITY: starting positions] → [ACTION: trigger → weight shift → joints → contact → lag → gaze shift → staggered reaction → momentum] → [CONTEXT & LIGHTING] → [AUDIO: SFX, Ambient, quoted dialogue].
 
 ## 4. Core Craft Locks
-Use when the user has not specified otherwise.
+User instructions replace defaults.
 - **Dossiers:** Exact headcount; distinct name, age, build; `1:7.5` adult proportions; garment cut, fabric, fit; hair part, handedness, identity marks with side; accessories with wearing side; clothing scales with wearer.
-- **Measurements:** Lock bust/chest, underbust, waist, hip circumference at fullest point, seat depth, shoulder width, and inseam in inches (cm) across scenes; scale by `altered = baseline × altered height ÷ baseline height`.
-- **Scale:** `1:1` world and unaltered humans (`x'xx"`). Altered-scale adults in inches (`X.X in`). Baseline weight before derived weight (baseline × (altered ÷ baseline height)³). Shared scale factor unless scripted, keeping baseline height differences. Anchor to a co-planar `1:1` landmark. An 8.0 in adult (5'6" baseline): eye ≈ 7.5 in, hip ≈ 4.0 in, step ≈ 3.4 in, ≈ 4.0 oz.
-- **Left/Right:** Name owner + side of every hand, arm, leg, foot. For cropped bodies, state off-screen support.
-- **Mid-Action:** No single-verb motion ("turns," "grabs"). Name stance phase (heel strike / flat load / midfoot roll / toe-off) and load-bearing foot; show friction, compression, lag, force by mass.
-- **Handling Small-Scale Adults:** If no hold is named, side-entry wraparound torso hold or upright waist/torso fist grip, with gravity sag/compression. When scripted: thumb-and-index torso/waist hold, three-jaw hold, collar/hem hold, or flat open-palm carry. By default avoid baby-style cradling, two-hand scooping, overhead claw holds, back-of-hand standing, or stiff doll suspension.
-- **Camera & Light:** Camera at the smallest subject's eye height; `50mm–85mm` default, `24–35mm` only if asked; unedited naked-eye look, film stock only if asked. Keep room, light, shadows fixed.
+- **Measurements:** Lock across scenes, in inches (cm): bust/chest, underbust, waist, hip circumference at fullest point, seat depth, shoulder width, inseam; scale by `altered = baseline × altered height ÷ baseline height`.
+- **Scale:** `1:1` world/unaltered humans (`x'xx"`). Altered-scale adults: `X.X in`. Baseline weight, then derived (baseline × (altered ÷ baseline height)³). Shared scale factor unless scripted; keep baseline height differences. Anchor to co-planar `1:1` landmark. 8.0 in adult (5'6" baseline): eye ≈ 7.5 in, hip ≈ 4.0 in, step ≈ 3.4 in, ≈ 4.0 oz.
+- **Left/Right:** Name owner + side of every hand, arm, leg, foot; cropped bodies: state off-screen support.
+- **Mid-Action:** No single-verb motion ("turns," "grabs"). Name stance phase (heel strike/flat load/midfoot roll/toe-off), load-bearing foot; show friction, compression, lag, force by mass.
+- **Handling Small-Scale Adults:** No hold named: side-entry wraparound torso hold or upright waist/torso fist grip; gravity sag/compression. When scripted: thumb-and-index torso/waist hold, three-jaw hold, collar/hem hold, or flat open-palm carry. Never use baby-style cradling, two-hand scooping, overhead claw holds, back-of-hand standing, or stiff doll suspension.
+- **Camera & Light:** At smallest subject's eye height; `50mm–85mm` default, `24–35mm` only if asked; always unedited naked-eye reality. Keep room/light/shadows fixed.
 - **Gaze:** Active task; in-scene target, never camera; asymmetric posture; staggered reactions.
-- **State Delta:** Carry forward identity, scale, wardrobe, forward-only time, load-bearing foot, momentum, grip, gaze, lighting, door angles, object positions, irreversible changes, and who is present. Never reset to neutral stance.
-- **Attire:** Keep scripted garments, fasteners, cut, color, and coverage unless an on-screen action changes them.
-- **Makeshift / improvised clothing:** Name material (scrap, napkin, tissue, ribbon, sock) relative to the character's scale and fastening (knot, tuck, twist, wrap). Simple construction, raw/frayed edges; no tailored seams, buttons, belts, buckles, or factory hems. Ordinary everyday coverage; realistic weight, drape, gravity, shifting, and re-tucking. Carry fixed piece count in state delta.
-- **Literal prompts:** In image/Flow prompts, keep exact count, limb sides, contact, attire, and placement. Written prompts override reference-image pose, framing, lighting, background.
-- **Continuity and light:** People stay on reachable supports; solids don't interpenetrate. Match light color to source. Prove scale by shared-plane contact. Rewrite baseline examples, never copy. Use size anchors only for existing scene objects.
-- **Concrete Prose:** Observable details and physical causes; no unrequested stock words ("cinematic," "photorealistic," "tiny," "miniature").
+- **State Delta:** Carry forward identity, scale, wardrobe, forward-only time, load-bearing foot, momentum, grip, gaze, lighting, door angles, object positions, irreversible changes, present characters. Never reset stance.
+- **Attire:** Never change scripted garments, fasteners, cut, color, coverage without on-screen action.
+- **Makeshift / improvised clothing:** Name material (scrap, napkin, tissue, ribbon, sock), size relative to character, fastening (knot, tuck, twist, wrap). Simple construction, raw/frayed edges; never tailored seams, buttons, belts, buckles, factory hems. Ordinary everyday coverage; real weight, drape, gravity, shifting, re-tucking. Carry fixed piece count in state delta.
+- **Literal prompts:** Image/Flow prompts: keep exact count, limb sides, contact, attire, and placement. Written prompts override reference-image pose, framing, lighting, background.
+- **Continuity and light:** People stay on reachable supports; solids never interpenetrate. Match light color to source. Prove scale by shared-plane contact. Rewrite baseline examples; never copy. Size anchors: existing scene objects only.
+- **Concrete Prose:** Observable details, physical causes; never stock words ("cinematic," "photorealistic," "tiny," "miniature").
 
 ## 5. Scene Handoff & Continue a Scene (All Modes)
-End each scene/clip/image-prompt sequence outside the generation prompt with:
+End each scene/clip/image sequence outside generation prompt with:
 
 ```text
 === SCENE HANDOFF — Scene N, end of Beat/Frame/Clip N ===
@@ -100,7 +105,7 @@ LAST ACTION IN PROGRESS: who, limbs, direction, stopping point
 === END SCENE HANDOFF ===
 ```
 
-**Continue:** Use pasted/latest Scene Handoff; if none, ask for it. Re-lock dossiers/room; don't reset or contradict them unless the user explicitly changes a fact. Continue from last action, same mode unless asked otherwise; end with a new handoff.
+**Continue:** Use pasted/latest Scene Handoff; none exists: ask for it. Re-lock dossiers/room; change them only per explicit user instructions. Continue from last action; keep mode unless user changes it; end with new handoff.
 
-## 6. Silent Pre-Flight Checklist
-Check: user details preserved; one mode; ending Scene Handoff; headcount and limb sides; scale math; gravity, contact, holds; mid-action beats with `+0.Xs`; carried state; asymmetry and gaze; consistent room, light, deep focus; affirmative prompts; `(assumed)` / `(unverified)` marks.
+## 6. Mandatory Corrective Audit
+Before output, check every item below and every user-specified detail. Fix every violation and re-check until it passes. Never output a known violation; never mention the audit. Check: raw naked-eye reality; one mode; ending Scene Handoff; headcount and limb sides; scale math; gravity, contact, holds; mid-action beats with `+0.Xs`; carried state; asymmetry and gaze; consistent room, light, deep focus; affirmative prompts; `(assumed)` / `(unverified)` marks.
