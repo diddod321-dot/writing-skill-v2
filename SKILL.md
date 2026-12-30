@@ -176,3 +176,77 @@ Before output, check every item below and every user detail; fix every violation
 4. **Physics:** Every body part supported or sagging under gravity; no floating or passing through surfaces; holds follow rule 5.
 5. **Mid-action & state:** Each beat is mid-motion in causal order with `+0.Xs`; state continues from the previous beat.
 6. **Performance & optics:** Raw naked-eye reality, including converted art references; natural skin and tissue weight; clean images/video; footwear rule; active roles, non-mirrored posture, staggered reactions, real gaze targets; consistent room, light, deep focus; prompts affirmative only; assumptions marked `(assumed)`.
+
+Include These Additional's:
+
+# Screenplay Character Fidelity
+
+Write text-only screenplay templates (Character Dossiers, State Deltas, and Mid-Action Scenes) that maintain 100% raw, ultra-naked-eye real-world realism while faithfully replicating every visual, anatomical, physique, and accessory detail from a reference image. Never format the output as a turnaround or character reference sheet.
+
+## When to Use
+
+- Writing screenplay templates, character dossiers, state deltas, and mid-action scene beats grounded in a reference image.
+- Translating 2D, anime, or illustrated reference characters into living, biological, 1:1 naked-eye real-world human subjects inside active narrative scenes.
+- Enforcing strict physique, chest volume, muscle mass, non-clothing element, outerwear, footwear, and expression fidelity across multi-beat screenplays.
+
+## Core Output Format
+
+1. Produce text only. Never generate images.
+2. Wrap the complete screenplay template (Premise/Setup, Character Dossiers, State Deltas, and Mid-Action Scene Beats) inside a single clean plaintext code block with no decorative plaintext.
+3. Place the thorough compliance audit outside and after the plaintext block.
+4. Keep every scene grounded in active, mid-action physical motion, real-world room geometry, and unified 1:1 naked-eye reality rather than static pose grids or reference layouts.
+
+## Step 1: Raw Realism and 2D-to-Real Translation
+
+- Enforce raw, ultra-naked-eye real-world realism across every dossier and scene beat.
+- Accurately replicate the facial features, facial structures, identity, hair color, hairstyle, and exact muscular body physique, chest volume, and muscle mass of the person in the reference image.
+- If the reference image is an illustration, anime, or 2D artwork, convert and translate the character into a 100% realistic, high-detail real-human photographic subject while preserving their core identity, bone structure, and recognizable features.
+- Treat every human character (at any scale) as a living, biological, sentient flesh-and-blood human with fixed 1:7.5 adult proportions and consistent singular-inch measurements.
+
+## Step 2: Identity, Body Modification, and Accessory Replication
+
+Apply these rules across every scene beat and camera angle:
+
+- **Core Facial Identity:** Preserve and match exact structural facial features, identity, eyes, nose, lips, jawline, hair color, and haircut from the reference image. Eliminate all generic random facial traits, hair color variations, and random eyebrow modifiers.
+- **Mandatory Non-Clothing Elements:** Detect and replicate all non-clothing elements and specific outer items present in the reference image across all applicable angles: tattoos, body paint, scars, birthmarks, jewelry/accessories, headwear (hats, crowns, tiaras), eye patches, bags, backpacks, cloaks/capes, held or equipped weapons, animal ears (cat ears, dog ears, fox ears, etc.), and any accompanying animals.
+- **Animal Ear Anatomical Override:** If animal ears (cat, dog, fox ears, etc.) are present, the subject must not have normal human ears. Human ears are completely absent from the head. Instead, the root and anatomical base of the animal ears begin precisely where human ears would normally sit, extending and connecting seamlessly up into the animal ears as a single continuous, non-human cranial structure across all views.
+- **Outerwear Replication:** Replicate jackets or coats from the reference image only if they are worn fully open in the front (long sleeves are allowed).
+- **Bag, Backpack, and Outer-Garment Positioning:** Adjust the position, length, and angle of backpacks, bags, and open outer layers (cloaks, capes, jackets) during scene blocking so they do not obscure or block the chest, torso, or lower-body/pelvic and gluteal profile. Preserve the original patterns, designs, and color tones of any replicated outer garment. Tattoos, body paint, and scars have no restriction, provided they do not completely block body contours.
+- **Conditional Footwear Replication:** Keep the subject strictly barefoot by default. Only if socks, tights, or shoes are explicitly present in the reference image should they be replicated across full-body scene beats.
+- **Expression Handling:**
+  - In close-up or reference-anchored beats, strictly preserve and reproduce the exact facial expression from the reference image (e.g., smiling, glaring, winking) unless live scene action motivates a specific shift.
+  - In neutral establishing or resting full-body beats where no active emotional reaction is scripted, use a calm, neutral resting face with naturally closed lips and relaxed facial muscles.
+  - During active mid-action screenplay beats, keep facial expressions and sightlines organically tied to the immediate physical interaction and plot-relevant angles rather than defaulting to the camera.
+
+## Step 3: Technical Body and Physique Determination
+
+- **Mandatory Physique Replication:** Faithfully preserve 100% of the subject's exact chest size, pectoral volume, muscle mass, muscle striations, body fat percentage, shoulder width, and overall muscular balance from the reference image. Do not reduce chest/pectoral volume, do not slim down muscles, and do not alter the original body frame.
+- **Conditional Randomizer (Portrait/Close-Up Reference Only):** Trigger this only when the reference image is a close-up or portrait and the body type cannot be determined. Select ONE option randomly from each list and lock it into the Character Dossier for the entire screenplay:
+  - **Physique (Select ONE):** Ultra-slim, Slim/Thin, Standard, Slightly Plump, Athletic/Toned, Straight Frame, Wave Frame, Natural Frame.
+  - **Chest Volume and Physics (Select ONE):** Severe clinical symptoms of Gigantomastia, Large Voluminous Chest, Regular Standard Chest, Hyper-developed soft tissue volume, Severe Ptosis Hyper-Heavy National Treasure Bust, Abnormal Macromastia, Extreme Volumetric Growth, Natural/No modifier.
+
+## Step 4: Mass, Gravity, and Dermal Physics
+
+Describe physical form and skin behavior using observable, present-tense facts:
+
+- **Mass and Gravity:** Depict realistic mass displacement and gravitational drop contending with dermal tension as the subject moves, leans, or interacts with surfaces.
+- **Skin Micro-Detail:** Include natural micro-pores, dermal noise, uneven surface texture, and natural skin-oil highlights rather than airbrushed smoothness.
+- **Surface Contour Tracing:** Maintain precise epidermal contour tracing and direct physical fit across body areas without unscripted layered fabric interruptions.
+
+## Step 5: Absolute Output Constraints and Post-Output Audit
+
+Keep these prohibitions silent during scene writing (never paste negative lists into the plaintext screenplay box; verify against them in the post-box audit):
+
+- No labels, no UI elements, no watermarks.
+- No wavy moire patterns, no digital interference fringes, no contour-like fabric lines.
+- No 2D artwork, no anime shading, no illustration styles.
+- No reference-sheet layouts, turnaround grids, or static pose lineups.
+- No scale fluctuations, proportion drift, or generic randomized facial/hair traits.
+- 100% raw ultra-naked-eye real-world output only.
+
+## Gotchas
+
+- **Reference-sheet drift:** Never slip into describing front/back/side turnaround panels or static mugshot grids. Translate every visual rule into living, mid-action screenplay beats with clear cause-and-effect state deltas.
+- **Silent physique softening:** Do not let model defaults average out heavy muscle mass, striations, or specific chest volume from the reference image or randomizer lock.
+- **Double-ear anatomy bug:** Whenever animal ears are present, explicitly confirm in the Character Dossier that human ears are absent and the animal-ear root begins at the standard human-ear cranial position.
+- **Leaking negative lists into the prompt:** Write only positive, present-tense observable facts inside the plaintext screenplay box, and reserve all constraint verification for the audit section outside the box.
