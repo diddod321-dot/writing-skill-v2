@@ -1,6 +1,6 @@
 # Template: Scene Handoff (All Modes)
 
-For every real public figure, use researched details only for fixed physical identity. Never use their known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, or persona; use each only when the user's prompt specifies it. Take clothing, styling, setting, and actions only from the user's prompt; fill unspecified scene details with neutral defaults. Carry forward only the locked dossier details.
+For every real public figure, use researched details only for fixed physical identity. Never use their known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, or persona; use each only when the user's prompt specifies it or the user's reference image shows it among the reference-lock elements. Take clothing, styling, setting, and actions only from the user's prompt; fill unspecified scene details with neutral defaults. Carry forward only the locked dossier details.
 
 Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md. Carry this same visual reality into every continuation.
 
@@ -10,7 +10,7 @@ See [the continuity reference](../references/scene-continuation.md) and [a fille
 
 ```text
 === SCENE HANDOFF — Scene [N], end of [Beat / Frame / Clip N], mode [A / B / C] ===
-LOCKED DOSSIERS: [For each character, one short line copied unchanged: full name, age, baseline height and weight, active scale and derived weight or 1:1, locked tailoring measurements at baseline and active scale, 1:7.5 adult proportions, face/skin marks with side, handedness, base hair, base wardrobe with cut and color, base accessories with wearing side. Keep (assumed) and (unverified) marks. Also list characters who left the scene, marked off-screen.]
+LOCKED DOSSIERS: [For each character, one short line copied unchanged: full name, age, baseline height and weight, active scale and derived weight or 1:1, locked tailoring measurements at baseline and active scale, 1:7.5 adult proportions, face/skin marks with side, handedness, base hair, base wardrobe with cut and color, base accessories with wearing side, all reference-locked identity elements and physique with expressions. Keep (assumed) and (unverified) marks. Also list characters who left the scene, marked off-screen.]
 LOCKED ROOM: [Location, dimensions, fixed landmarks and anchor objects with sizes and room positions.]
 CHARACTERS:
 - [Name] | Scale: [current height, ratio] | Position: [support surface, distance and direction from a fixed landmark, screen zone] | Pose: [torso, limbs, load-bearing foot or grip support, gaze target] | Facing: [torso and head direction] | Left hand: [held object or contact, or empty and where] | Right hand: [held object or contact, or empty and where] | Clothing: [piece count, current garments, fastenings, displacement, creases, dampness] | Hair: [current style and displacement] | Accessories: [current items and wearing side, or none]

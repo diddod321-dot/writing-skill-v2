@@ -67,6 +67,7 @@ Add every field below to each fictional character's dossier, marking assumed val
 - **Handedness:** left- or right-handed, kept for writing, signing, and tool use.
 - **Wardrobe specificity:** named silhouette, collar type, sleeve end pinned to an anatomical landmark, fabric, knit or weave, color hue plus value or finish, hem endpoint pinned to an anatomical landmark, footwear style, sole profile, and lace or strap closure state.
 - **Accessories:** itemized list with material, size, and left-or-right wearing side. If wrists, ears, neck, or feet are bare, say so explicitly so extra items are not added.
+- **Reference image:** Record and apply both locks in Section 9.
 - **Public figures:** see Section 8.
 
 ## 6. Units, Proportions & Identity Persistence
@@ -113,8 +114,37 @@ When a real public figure is named, research that person before writing the doss
 - **Sources:** Use primary sources; without primary sources, use reputable reporting. If sources disagree, use the most reliable one and note the reported range in the dossier, for example: height 5'9" (reported range 5'9"–5'10").
 - **Missing physical details:** Never invent or estimate physical details that are not reliably published, such as private body measurements, weight, or undocumented facial details. Write the field as (unverified) or leave it out. This section takes precedence over filling missing physical details with (assumed) values and over deriving individual body measurements from canonical ratios.
 - **No web search:** Use only well-established facts about fixed physical identity. Mark anything uncertain as (unverified).
-- **No signature defaults:** Never apply any generic or signature default associated with the public figure: known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, mannerisms, gestures, or persona. Use each such element only when the user's prompt specifies that element.
-- **Scene details:** Take clothing, styling, setting, and actions only from the user's prompt. For every scene detail the user did not specify, use this skill's normal neutral defaults and mark it (assumed); never use the person's typical look for any era or event. Use plain everyday clothing with full ordinary coverage, plain natural hair in their verified color, no added makeup or accessories, empty hands unless the scripted action requires an object, a plain ordinary setting, neutral posture, and neutral speech consistent with the user's scene. Keep these details ordinary and distinct from the person's known signature elements.
-- **References:** Use appearance reference images only to extract fixed facial and physical identity; never copy clothing, hairstyle, makeup, accessories, props, pose, or setting from them.
-- **Lock and scale:** Lock the verified physical details and the scene details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale only documented measurements; leave undocumented ones as (unverified) or omitted. Change hair, clothing, setting, or actions only through the user's explicit instructions or an on-screen action following the user's prompt.
-- **Audit:** Before output, compare every element of each public figure against the dossier. Remove every signature or generic public-figure element that the user's prompt does not specify, replace it with a neutral default, and re-check.
+- **No signature defaults:** Never apply any generic or signature default associated with the public figure: known outfits, costumes, uniforms, hairstyles, makeup, accessories, props, poses, settings, catchphrases, mannerisms, gestures, or persona. Use each such element only when the user's prompt specifies that element or the user-provided reference image shows it among the elements in Section 9.
+- **Scene details:** Take clothing, styling, setting, and actions only from the user's prompt. For every scene detail the user did not specify, use this skill's normal neutral defaults and mark it (assumed); never use the person's typical look for any era or event. Use plain everyday clothing with full ordinary coverage, plain natural hair in their verified color (hair color and cut from a user-provided reference under Section 9), no added makeup or accessories beyond Section 9 reference elements, empty hands unless the scripted action or Section 9 requires an object, a plain ordinary setting, neutral posture, and neutral speech consistent with the user's scene. Keep these details ordinary and distinct from the person's known signature elements.
+- **References:** Use user-provided reference images under Section 9. Never copy clothing, makeup, poses, or settings from them, and never add signature elements from the person's known appearance.
+- **Lock and scale:** Lock the verified physical details and the scene details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale documented measurements and qualities locked from the user-provided reference under Section 9; leave unpublished numerical measurements as (unverified) or omitted. Change hair, clothing, setting, or actions only through the user's explicit instructions or an on-screen action following the user's prompt; establish initial hair and reference elements under Section 9.
+- **Audit:** Before output, compare every element of each public figure against the dossier. Remove every signature or generic public-figure element that neither the user's prompt nor the listed elements in the user-provided reference under Section 9 specify, replace it with a neutral default, and re-check. Verify both Section 9 locks.
+
+## 9. Identity & Element Lock and Physique Lock
+
+Both locks are mandatory. Apply both locks exactly whenever the user provides a reference image. Record the locked features in the character's dossier and carry them unchanged across scenes and Scene Handoffs.
+
+### Identity & Element Lock
+
+- **Face and hair:** Replicate the exact facial structure, eyes, nose, lips, jaw, hair color, and hair cut from the reference.
+- **Elements:** Replicate tattoos, scars, jewelry, headwear, eye patches, weapons, and bags, keeping their appearance and original anatomical side or position.
+- **Animal ears:** Where the reference shows animal ears, remove the human ears and place the animal ear base at the same position. Render the fur, skin, and attachment with realistic texture and light.
+- **Animals:** Replicate every animal present in the reference, including its species, size, coloring, and markings.
+- **Expression:** Close-ups keep the reference expression. Full-body views use a flat neutral expression (真顔): closed lips, relaxed face.
+- **Clothing:** Clothing follows the user's prompt under the existing clothing rules.
+
+### Physique Lock
+
+- Replicate the reference's shoulder width, overall frame, body fat, muscle mass, and muscle definition exactly, including pectoral mass and muscle striations where visible.
+- Never slim, idealize, or beautify the body.
+- Chest/bust size follows the reference or the dossier's locked measurement. If sources differ, use the user's explicit instructions first, then previously locked dossier measurements, then the reference; lock one consistent value.
+- **Portrait-only reference:** Use the user's prompt or dossier measurements for the body. With neither, use a plain average adult build for the stated age, sex, and height, and mark it (assumed). For public figures, keep this average build a general visual description and leave unpublished numerical measurements (unverified) or omitted under Section 8.
+- Scale the locked physique proportionally whenever the character's scale changes.
+
+### Public Figures With a Reference Image
+
+- Combine verified research on fixed physical identity with the user-provided reference image. Where they differ on the listed reference features, use the user-provided reference image.
+- Treat the listed identity elements, animal features, animals, and physique visible in the user-provided reference as specified by the user for that character.
+- Never add any outfit, costume, uniform, hairstyle, makeup, accessory, prop, pose, setting, catchphrase, or persona from the person's known appearance beyond what the user's prompt or user-provided reference specifies.
+- Take clothing, setting, and actions only from the user's prompt; fill every remaining unspecified scene detail with neutral defaults.
+- The written prompt overrides the reference image's pose, framing, lighting, and background.

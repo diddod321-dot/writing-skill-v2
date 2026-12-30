@@ -29,7 +29,7 @@ Modern image/video engines (Nano Banana, Veo, Flow) parse full grammatical prese
 2. **Repeat a Compact Lock in Frames-to-Video:** Copy the same compact **Locked Continuity** line (characters, scale, current clothing and hair, room, lighting) word for word into every clip. Do not add new wording for faces or outfits between clips. The remaining video text covers motion path, force/speed, gaze shifts, camera movement, and sound.
 3. **Assign Explicit Roles & "Do-Not-Copy" Boundaries to `@Ingredients`:**
    - Keep active references lean (2–3 per shot: e.g., subject + key prop/room) with consistent labels (`Reference 1`, `Reference 2`).
-   - *Appearance reference:* Pull exact face, build, proportions, and wardrobe; explicitly ignore its pose, framing, lighting, and background.
+   - *Appearance reference:* Apply the Identity & Element Lock and Physique Lock in [dossiers and scale](dossiers-and-scale.md#9-identity--element-lock-and-physique-lock); take clothing from the user's prompt; ignore the reference's pose, framing, lighting, and background.
    - *Story-continuation reference (prior beat):* Carry forward exact room, lighting, contact points, garment creases, momentum, and elapsed time; advance to a new action/pose.
 4. **Prevent Multi-Beat Quality Loss:**
    - Draft and iterate at 1K–2K; branch beat variations in 1–2 hops directly from the sharpest approved master rather than re-feeding generated outputs over long chains. Upscale to 4K only on final selects.
@@ -44,7 +44,7 @@ Modern image/video engines (Nano Banana, Veo, Flow) parse full grammatical prese
 ## 4. Literal Prompt Execution (Flow and image tools)
 
 - Execute every written clause: exact subject count, left/right limbs, contact points, attire, facing, and placement.
-- The written prompt overrides a reference image's pose, framing, lighting, and background. An appearance reference supplies face, build, and wardrobe only.
+- The written prompt overrides a reference image's pose, framing, lighting, and background. An appearance reference supplies the identity, elements, animals, and physique defined by the reference locks; clothing follows the user's prompt.
 - Do not drop, merge, or reinterpret written clauses. Do not add unprompted props, extras, effects, or clutter.
 - Keep the exact panel-to-panel action change that was scripted.
 - Panel count, when the user asks for panels in one image, matches the requested number exactly, in one borderless left-to-right row. See `camera-continuity-and-state-delta.md`, Section 6.
