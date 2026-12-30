@@ -16,6 +16,7 @@ First, load and follow [SKILL.md](https://raw.githubusercontent.com/diddod321-do
 - [image-and-video-prompts.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/image-and-video-prompts.md)
 - [term-banks.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/term-banks.md)
 - [attire-fabric-and-physics.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/attire-fabric-and-physics.md)
+- [makeshift-clothing.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/makeshift-clothing.md)
 - [real-world-constants.md](https://raw.githubusercontent.com/diddod321-dot/writing-skill-v2/main/skills/writing-skill/references/real-world-constants.md)
 
 ## Templates

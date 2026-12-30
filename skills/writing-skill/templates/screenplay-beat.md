@@ -1,6 +1,6 @@
 # Template: Screenplay Scene (Mode A)
 
-This keeps the layout of the original "Naked-Eye Reality Screenplay Template" and fills each beat with the 6-field schema. Fill every bracketed field with concrete, scene-specific facts. Mark values the user did not give as `(assumed)`. Remove all brackets before outputting. Filled example: `../examples/screenplay-example.md`.
+This keeps the layout of the original "Naked-Eye Reality Screenplay Template" and fills each beat with the 6-field schema. Fill every bracketed field with concrete, scene-specific facts. Mark values the user did not give as `(assumed)`, except for real public figures as noted below. Remove all brackets before outputting. Filled example: `../examples/screenplay-example.md`.
 
 ```text
 [CONCISE NON-EXAGGERATED TITLE]
@@ -13,7 +13,7 @@ INT./EXT. [SPECIFIC 1:1 LOCATION] — [TIME OF DAY]
 [Room & Lighting Lock: room dimensions, floor/surface material, fixed furniture and landmarks with 1:1 dimensions and positions, named in-scene light source + frame edge + color temperature + shadow direction.]
 
 [Character Dossiers — Lock Once Before Beat 1]
-- [Full Name], [Age]: Baseline [x'xx"], [baseline weight lb]; Active scale [1:1 OR X.X in (scale ratio, derived weight oz/g)]; 1:7.5 adult proportions; Measurements [chest/bust-waist-hip in, shoulder width, arm/thigh/shin/neck/head proportions, build notes]; Hair/skin details [part side, length, identity marks with side]; Handedness; Clothing and exact condition [garment cut, fabric, fit, hem landmark, footwear/barefoot]; Accessories [material, size, left/right side, or explicitly none]; Distinctive stance, fidgets, weight shifts, expressions, stride, grip, speech, and habits.
+- [Full Name], [Age]: Baseline [x'xx"], [baseline weight lb]; Active scale [1:1 OR X.X in (scale ratio, derived weight oz/g)]; 1:7.5 adult proportions; Tailoring measurements, baseline → active scale, each in inches (cm) [bust/chest; underbust; waist; hip circumference at fullest point; seat depth; front/back rise; shoulder width; inseam; neck circumference; sleeve length; altered = baseline × altered height ÷ baseline height]; build notes; Hair/skin details [part side, length, identity marks with side]; Handedness; Clothing and exact condition [piece count; for standard clothing: garment cut, fabric, fit, hem landmark; for improvised clothing: source material and size, fastening, drape; footwear/barefoot]; Accessories [material, size, left/right side, or explicitly none]; Distinctive stance, fidgets, weight shifts, expressions, stride, grip, speech, and habits.
 
 BEAT 1 [Time delta: +0.0s]
 1. Beat Index & Time Delta: Beat 1 | +0.0s | [location] | [light source, frame edge, color temperature].
@@ -30,7 +30,7 @@ BEAT 1 [Time delta: +0.0s]
    - Hand grip, compression, and contact residue: [...]
    - Locomotion and weight supports: [...]
    - Surface contact: [...]
-   - Garment displacement: [...]
+   - Garment displacement and locked piece count: [...]
    - Breath or facial change: [...]
    - Time elapsed: [+0.Xs]
    - Clock or elapsed-time reading: [...]
@@ -46,3 +46,5 @@ CUT TO:
 ```
 
 After the final `CUT TO:` of every scene, add a filled [Scene Handoff](scene-handoff.md). When continuing, copy the handoff's locked dossiers and room and start from its last action.
+
+For a real public figure, research first and use verified public details only; see [Section 8 of the dossier reference](../references/dossiers-and-scale.md#8-public-figures). Mark unpublished or uncertain fields `(unverified)` or omit them.

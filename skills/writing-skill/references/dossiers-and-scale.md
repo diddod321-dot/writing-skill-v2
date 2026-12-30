@@ -8,8 +8,8 @@ Lock one dossier per `Character Subject` before Beat 1. Carry every locked value
 
 - **Identity & Headcount:** Full name, exact age, and exact headcount per scene. Pairwise distinct builds, faces, silhouettes, hair, and speech rhythms—never clone defaults or reuse prior-chat names when new characters are requested.
 - **Canonical Adult Proportions (`1:7.5`):** All adult subjects at every scale maintain 7.5-heads-tall adult proportions (head = `H / 7.5`, eye level = `0.933 H`, shoulder = `0.82 H`, hip midpoint = `0.50 H`, knee = `0.28 H`, outer shoulder breadth ≈ `0.24 H`, foot length ≈ `0.15 H`). Never compress altered-scale adults into stumpy, chibi, or childlike proportions.
-- **Numbered Measurements:** State concrete measurements rather than vague adjectives ("curvy," "athletic," "petite"): baseline height (`x'xx"`), baseline weight (lb), chest/bust–waist–hip measurements (in), shoulder breadth, limb taper, and build notes.
-- **Wardrobe & Persistence:** Specify exact garment cut, fabric weave/weight, fit, fasteners, wear state, and footwear/barefoot status. Wardrobe scales uniformly with the wearer and stays permanently at that exact scale in one fixed drop spot if removed.
+- **Numbered Measurements:** Use tailor-style numbers. Record baseline height (`x'xx"`), baseline weight (lb), and every tailoring measurement in Section 7, with baseline values first and active-scale values second. For real public figures, follow Section 8.
+- **Wardrobe & Persistence:** Specify exact garment cut, fabric weave/weight, fit, fasteners, wear state, and footwear/barefoot status. A character's own wardrobe scales uniformly with the wearer and stays permanently at that exact scale in one fixed drop spot if removed. For improvised clothing, see [makeshift clothing](makeshift-clothing.md).
 - **Subject-Relative Handedness:** Always track left vs. right from the subject's own body orientation (never flip left/right across camera cuts).
 
 ## 2. Scale Integrity & World Anchoring
@@ -65,7 +65,7 @@ Add these to each dossier when they are known or can be locked as assumptions. C
 - **Handedness:** left- or right-handed, kept for writing, signing, and tool use.
 - **Wardrobe specificity:** named silhouette, collar type, sleeve end pinned to an anatomical landmark, fabric, knit or weave, color hue plus value or finish, hem endpoint pinned to an anatomical landmark, footwear style, sole profile, and lace or strap closure state.
 - **Accessories:** itemized list with material, size, and left-or-right wearing side. If wrists, ears, neck, or feet are bare, say so explicitly so extra items are not added.
-- **Public figures:** use the full given and family name, not a nickname or first name only. Keep true facial likeness (bone structure, eye set, jawline, hairline), real-world height, build, and measurements, and characteristic expressions, gaze habits, posture, and mannerisms.
+- **Public figures:** see Section 8.
 
 ## 6. Units, Proportions & Identity Persistence
 
@@ -79,3 +79,36 @@ Add these to each dossier when they are known or can be locked as assumptions. C
 - **Scale contrast:** prove a large size difference with shared-plane contact and geometry. When the smaller subject looks up, the camera may sit at that subject's true eye height and look upward, with the larger form's overhead shadow falling across them. Keep both scales in one shared room atmosphere, light temperature, and focus. Do not fake size with forced perspective, optical overlap, or a tilt-shift miniature look.
 - **Requested details stay intact:** keep every requested height, size ratio, scale contrast, build, and measurement as given. Do not average builds or shrink a stated height contrast toward ordinary dimensions. Finish foreground, midground, and background as a complete real room, not a blank or unfinished backdrop.
 - **Pocket-object anchors:** coins, cards, batteries, and cans keep their real size beside fingertips. A coin or card resting on a table casts a razor-thin contact shadow, not a floating gap. Upright cans keep cylindrical perspective, not a flat top-down lid.
+
+## 7. Tailoring Measurements
+
+Record fitting measurements for every fictional character (for public figures, see Section 8), standing relaxed, with the tape level and flat against the body. Write each value in inches and centimeters (`cm = in × 2.54`), using numbers only.
+
+| Measurement | How to measure |
+|---|---|
+| **Bust / chest** | Horizontal circumference around the fullest part of the chest. |
+| **Underbust** | Horizontal circumference around the lower ribcage, directly below the chest line. |
+| **Waist** | Horizontal circumference at the natural waist, between the lowest rib and the top of the hip bone. |
+| **Hip** | Horizontal hip circumference at the fullest point of the hips. |
+| **Seat depth** | Front-to-back distance across the hips, measured horizontally at hip level. |
+| **Rise** | Crotch seam to natural waist, measured at the front and at the back. |
+| **Shoulder width** | Across the back from one shoulder point to the other. |
+| **Inseam** | Inner leg from crotch to ankle bone. |
+| **Neck circumference** | Around the base of the neck. |
+| **Sleeve length** | From shoulder point over a slightly bent elbow to the wrist bone. |
+
+- **Locked:** Keep every measurement unchanged across beats, scenes, clips, and Scene Handoffs.
+- **Scaling:** All linear measurements scale proportionally whenever a character's scale changes: `altered = baseline × altered height ÷ baseline height`. Use the same units for both heights. Apply the formula to the original baseline value each time; do not chain rounded values.
+- **Worked values:** Lena Ortiz, baseline height 66.0 in, altered height 8.0 in, waist 28.0 in → `28.0 × 8.0 ÷ 66.0 = 3.39 in (8.61 cm)`.
+- **Weight:** Body weight remains a volume calculation: derived weight = baseline weight × (altered height ÷ baseline height)³.
+
+## 8. Public Figures
+
+When a real public figure is named, research that person before writing the dossier. Use web search when available.
+
+- **Documented details only:** Use verified, publicly documented details: official or reliably reported height, hair color and style, eye color, distinctive features, and typical look for the era or event mentioned.
+- **Name and likeness:** Use the full given and family name. Keep true facial likeness, characteristic expressions, posture, and mannerisms supported by those sources.
+- **Sources:** Prefer primary sources and reputable reporting. If sources disagree, use the most reliable one and note the reported range in the dossier, for example: height 5'9" (reported range 5'9"–5'10").
+- **Missing details:** Do not invent or estimate details that are not reliably published, such as private body measurements, weight, or undocumented facial details. Write the field as (unverified) or leave it out. This section takes precedence over filling missing details with (assumed) values and over deriving individual body measurements from canonical ratios.
+- **No web search:** Use only well-established facts. Mark anything uncertain as (unverified).
+- **Lock and scale:** Lock the verified details in the dossier and carry them across scenes and Scene Handoffs like any other character. Scale only documented measurements; leave undocumented ones as (unverified) or omitted. Update hair and clothing for a documented different era or event, or through an on-screen action.

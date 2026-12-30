@@ -7,7 +7,7 @@ Load this file when clothing, hair, footwear, bags, or object and surface physic
 - Render the scripted garment list as given: cut, hem, neckline, fabric weave and weight, matte or sheen finish, color, print, straps, knots, buttons, zippers, seams, fit tension, and coverage boundaries.
 - Do not silently add, remove, recolor, restyle, lengthen, layer, or reset attire between beats unless an on-screen physical action causes the change.
 - Carry displacement, creases, dampness, and wear forward. Creases do not heal themselves. Dampness does not vanish. Outfits do not reset.
-- Garment thickness scales with the wearer. It does not return to full-size bulk on a scale-altered person.
+- A wearer's own clothing scales in thickness with the wearer. Improvised clothing made from found household material keeps the source material's original thickness and weave; see [Makeshift / Improvised Clothing](makeshift-clothing.md).
 - Avoid vague labels such as "casual wear," "a shirt," "dark," or "sneakers" when the cut, fabric, color, sole, and closure can be named. Pin hem and sleeve length to an anatomical landmark.
 
 ## 2. Fabric, Seams & Hardware
@@ -16,9 +16,9 @@ Load this file when clothing, hair, footwear, bags, or object and surface physic
 - Buttons, buttonholes, and plackets show small pull gaps when the torso flexes. Zipper teeth match the garment's weight.
 - Sleeves, hems, and collars hang with gravity and shoulder slope. Overlapping layers show an inner collar, waistband, or cuff offset.
 - Pockets bulge and drag downward around a phone, wallet, or keys. Belts pass through loops and engage the buckle prong. Watches and bracelets slide toward the wrist bone. Pocketed hands show knuckle contours. Heavy hoods, jackets, and bags pull shoulder seams.
-- Knit cuffs, waistbands, and necklines recover and sit snug. Denim and canvas crease sharply and do not stretch like rubber. Wet cloth gains weight, hangs heavier, and clings. Thin sheer or tightly stretched lightweight cloth can show a faint skin tone; heavy wool stays opaque.
+- Knit cuffs, waistbands, and necklines recover and sit snug. Denim and canvas crease sharply and do not stretch like rubber. Wet cloth gains weight, hangs heavier, and clings. Light fabrics follow the body's movement closely; heavy wool hangs in broader, deeper folds.
 - Twisted straps, tucked collars, and flipped hems stay displaced until someone straightens them.
-- Simple improvised wraps, when the scene uses them, are one piece of household cloth with raw untailored edges and a basic knot or fold-and-tuck. They do not become tailored trousers, finished hems, belts, or extra layers unless the script says so.
+- For improvised clothing, use [Makeshift / Improvised Clothing](makeshift-clothing.md).
 
 ## 3. Hair
 

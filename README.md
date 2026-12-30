@@ -4,7 +4,7 @@ No skill support? Paste [COMPACT.md](COMPACT.md)
 
 # writing-skill-v2
 
-A clean, portable rebuild of `writing-skill` for photorealistic, physically grounded third-person screenplays, scene panels, and image/video prompts (including Google Flow / Nano Banana / Veo).
+A portable rebuild of `writing-skill` for photorealistic, physically grounded third-person screenplays, scene panels, and image/video prompts (including Google Flow / Nano Banana / Veo).
 
 ## Extension
 
@@ -12,12 +12,12 @@ The writing-skill extension is merged into this same skill. It is not a separate
 
 ## What changed from v1
 
-- **Agent Skills format:** `skills/writing-skill/SKILL.md` has valid frontmatter, a specific trigger description, and a body of about 2,400 words.
+- **Agent Skills format:** `skills/writing-skill/SKILL.md` has valid frontmatter, a specific trigger description, and a body of about 2,800 words.
 - **Modular files:** Detailed tables, biomechanics, camera and state-delta rules, Flow workflows, and craft term banks live in `skills/writing-skill/references/` and load only when needed.
 - **Filled examples:** `skills/writing-skill/examples/` has a complete 3-beat screenplay, a 3-beat image-prompt sequence, a Start Frame plus Flow video prompt, and the original skill's short sample phrasings.
 - **Original screenplay template kept:** `templates/screenplay-beat.md` keeps the original title, sub-heading line, `FADE IN:`, dossier list, and state-delta list.
 - **Contradictions resolved:** Each conflicting v1 rule has one default, listed in [`DECISIONS.md`](DECISIONS.md).
-- **Self-contained:** References to missing external files and unrelated adapters were removed.
+- **Self-contained:** All linked skill files are included in this repository.
 - **Original preserved:** `diddod321-dot/writing-skill` was left untouched as the archive.
 
 Every scene, video clip, and image-prompt sequence ends with a **Scene Handoff** block. Paste it into the next request, or say "continue", to start the next scene exactly where the last one ended.
@@ -35,7 +35,7 @@ writing-skill-v2/
 ├── .github/copilot-instructions.md           # GitHub Copilot pointer
 └── skills/writing-skill/
     ├── SKILL.md                              # Main Agent Skill entry point
-    ├── references/                           # Dossiers & scale, biomechanics, camera & state delta, prompts, term banks, attire & physics, real-world constants
+    ├── references/                           # Dossiers & scale, biomechanics, camera & state delta, prompts, term banks, attire & physics, makeshift clothing, real-world constants
     ├── templates/                            # Fill-in templates for the three modes
     └── examples/                             # Filled examples for the three modes + baseline snippets and handling baselines
 ```

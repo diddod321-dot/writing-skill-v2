@@ -105,6 +105,8 @@ Carry these forward with the existing ledger when they apply:
 - Irreversible changes: melted ice, crumpled paper, eaten food, lowered drink levels
 - Dampness, creases, hair displacement, and wear
 - Attire changes only when an on-screen action caused them
+- Locked clothing piece count and, for improvised clothing, fastening and displacement
+- Locked tailoring measurements, scaled only when the character's scale changes
 - Roster: who is present, and any visible exit or entrance
 - Identity marks, hair part, and handedness
 

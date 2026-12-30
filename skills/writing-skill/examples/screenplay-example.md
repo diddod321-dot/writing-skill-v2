@@ -20,8 +20,32 @@ INT. KITCHEN — MORNING
 [Room & Lighting Lock: 12 ft × 10 ft kitchen. Butcher-block counter along the back wall, 36.0 in high, 25.0 in deep. A 12 oz aluminum can (4.83 in tall) stands upright 3.0 in from the counter's front edge, screen-left of center. An 11 oz ceramic mug (3.75 in tall) sits 6.0 in screen-right of the can. A white electric kettle (9.5 in tall) stands 14.0 in screen-right of the mug. A stainless sink sits screen-left of the can. Light: soft daylight from a window on frame-left, neutral-warm, casting shadows toward frame-right. All surfaces, props, and architecture stay 1:1. (Room, props, and light assumed.)]
 
 [Character Dossiers]
-- Lena Ortiz, 29 (assumed): baseline 5'6", 140 lb (assumed). Active scale 8.0 in (1:8.25 of baseline; derived weight ≈ 4.0 oz). 1:7.5 adult proportions. Measurements (assumed): shoulders 1.9 in wide, standing reach 10.3 in overhead. Dark brown hair in a low bun, loose strands at the temples. Wardrobe: heather-gray cotton crew-neck T-shirt, black cotton leggings, barefoot. Habits: tucks loose hair behind her left ear with her left hand; shifts weight onto her right foot when listening.
-- Marcus Hale, 34 (assumed): 1:1, 6'0", 180 lb (assumed). 1:7.5 adult proportions. Measurements (assumed): shoulders 18.5 in wide. Short black hair, trimmed beard. Wardrobe: navy cotton henley with sleeves pushed to the forearms, gray sweatpants, gray wool socks. Habits: rests his left hand flat on the counter while waiting; speaks quietly.
+- Lena Ortiz, 29 (assumed): baseline 5'6", 140 lb (assumed). Active scale 8.0 in (1:8.25 of baseline; derived weight ≈ 4.0 oz). 1:7.5 adult proportions. Standing reach 10.3 in overhead (assumed). Dark brown hair in a low bun, loose strands at the temples. Wardrobe: heather-gray cotton crew-neck T-shirt, black cotton leggings, barefoot. Habits: tucks loose hair behind her left ear with her left hand; shifts weight onto her right foot when listening.
+  - Tailoring measurements (assumed), baseline → active 8.0 in (altered = baseline × altered height ÷ baseline height):
+    - bust: 34.00 in (86.36 cm) → 4.12 in (10.46 cm)
+    - underbust: 30.00 in (76.20 cm) → 3.64 in (9.25 cm)
+    - waist: 28.00 in (71.12 cm) → 3.39 in (8.61 cm)
+    - hip circumference at fullest point: 37.00 in (93.98 cm) → 4.48 in (11.38 cm)
+    - seat depth: 8.50 in (21.59 cm) → 1.03 in (2.62 cm)
+    - front rise: 10.50 in (26.67 cm) → 1.27 in (3.23 cm)
+    - back rise: 15.00 in (38.10 cm) → 1.82 in (4.62 cm)
+    - shoulder width: 15.70 in (39.88 cm) → 1.90 in (4.83 cm)
+    - inseam: 29.00 in (73.66 cm) → 3.52 in (8.94 cm)
+    - neck circumference: 12.50 in (31.75 cm) → 1.52 in (3.86 cm)
+    - sleeve length: 22.00 in (55.88 cm) → 2.67 in (6.78 cm)
+- Marcus Hale, 34 (assumed): 1:1, 6'0", 180 lb (assumed). 1:7.5 adult proportions. Short black hair, trimmed beard. Wardrobe: navy cotton henley with sleeves pushed to the forearms, gray sweatpants, gray wool socks. Habits: rests his left hand flat on the counter while waiting; speaks quietly.
+  - Tailoring measurements (assumed), 1:1:
+    - chest: 41.00 in (104.14 cm)
+    - underbust: 39.00 in (99.06 cm)
+    - waist: 34.00 in (86.36 cm)
+    - hip circumference at fullest point: 40.00 in (101.60 cm)
+    - seat depth: 9.50 in (24.13 cm)
+    - front rise: 11.50 in (29.21 cm)
+    - back rise: 16.50 in (41.91 cm)
+    - shoulder width: 18.50 in (46.99 cm)
+    - inseam: 32.00 in (81.28 cm)
+    - neck circumference: 15.50 in (39.37 cm)
+    - sleeve length: 25.00 in (63.50 cm)
 
 BEAT 1 [Time delta: +0.0s]
 1. Camera & Scale Anchor: Eye-level three-quarter view at Lena's 7.5 in eye height, 70mm rectilinear lens, f/11 deep focus. Lena stands 2.0 in screen-right of the 12 oz can; the can's top (4.83 in) sits just above her hip midpoint (4.00 in), pinning her scale on the same focal plane. Reveals: Lena's position relative to the can and mug.
@@ -35,7 +59,7 @@ BEAT 1 [Time delta: +0.0s]
    - Load-bearing foot: Lena's right foot (flat load). Marcus's right foot.
    - Momentum: Marcus's right arm mid-lift toward the kettle; kettle still on its base.
    - Grip: Marcus's right hand closing on the kettle handle.
-   - Garment displacement: Lena's T-shirt hem shifts slightly with her weight change.
+   - Garment displacement and locked piece count: Lena 2 pieces, Marcus 3 pieces; Lena's T-shirt hem shifts slightly with her weight change.
    - Breath/expression: Lena's lips parted mid-question.
    - Elapsed time: +0.0s
 
@@ -51,7 +75,7 @@ BEAT 2 [Time delta: +1.2s]
    - Load-bearing foot: Lena's left foot (midfoot roll), right foot stepping forward.
    - Momentum: Lena's right arm extending screen-right; Marcus's pour in progress.
    - Grip: Lena's right fingertips on the mug handle; Marcus's right hand around the kettle handle.
-   - Garment displacement: Lena's leggings crease behind her left knee.
+   - Garment displacement and locked piece count: Lena 2 pieces, Marcus 3 pieces; Lena's leggings crease behind her left knee.
    - Breath/expression: Marcus's jaw relaxed while speaking.
    - Elapsed time: +1.2s
 
@@ -67,7 +91,7 @@ BEAT 3 [Time delta: +2.4s]
    - Load-bearing foot: Lena's right foot (flat load).
    - Momentum: Lena pulling the mug toward herself; Marcus's kettle resting on its base.
    - Grip: Lena's right hand around the handle, left palm on the mug's side; contact pressure visible at both.
-   - Garment displacement: Lena's T-shirt pulled slightly across her right shoulder.
+   - Garment displacement and locked piece count: Lena 2 pieces, Marcus 3 pieces; Lena's T-shirt pulled slightly across her right shoulder.
    - Breath/expression: Lena's lips closed after speaking.
    - Elapsed time: +2.4s
 

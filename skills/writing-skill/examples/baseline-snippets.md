@@ -1,6 +1,6 @@
 # Baseline Snippets from the Original Skill
 
-Short sample phrasings from `diddod321-dot/writing-skill`, kept close to the original wording and cleaned only where needed to fit the resolved defaults. Use them as models for phrasing.
+Short sample phrasings from `diddod321-dot/writing-skill`, consistent with the resolved defaults. Use them as models for phrasing.
 
 ## 1. Mid-action movement in sequence (original SKILL.md, "Real-Time Action")
 
