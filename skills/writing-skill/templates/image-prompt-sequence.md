@@ -4,6 +4,8 @@ Filled example: `../examples/image-prompt-example.md`.
 
 Every output must use lifelike, raw, unedited naked-eye reality as defined at the top of SKILL.md.
 
+**Layout:** Use one independent landscape frame per beat, or, when panels in one image are requested, a single borderless horizontal row of side-by-side panels, left to right, with the exact count. Never use grids (2x2, 3x3, 2x3, or any other grid) or stacked, vertically stacked, or top-to-bottom panels.
+
 Keep Sections 1–3 word-for-word identical across every beat in the sequence. Edit only Section 4 per beat. Output affirmative observable details only—never include negative ban walls.
 
 ```text

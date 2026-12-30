@@ -81,7 +81,7 @@ These HAVE and AVOID lists come from the extension. Use HAVE wording as visible 
 - **Literal execution:** silent reinterpretation; dropped or merged clauses; reference-image pose, framing, or background bleed; unprompted props or extras.
 - **Prose:** internal monologue; mind-reading verbs ("trying to," "wanting to," "feeling"); theatrical dialogue; raw x/y/z coordinates; copying baseline examples verbatim.
 - **Stock look words:** cinematic, photorealistic, hyper-detailed, macro, dramatic lighting, dynamic pose, action pose, seamless, effortless, graceful, epic, atmospheric, aesthetic.
-- **Panels:** extra panels beyond the requested count; multi-row stacks; split-screen; grids unless asked; gutters; comic frames; uneven panel heights.
+- **Panels:** extra panels beyond the requested count; multi-row stacks; split-screen; all grids; vertically stacked and top-to-bottom panels; gutters; comic frames; uneven panel heights.
 - **Placement:** unreachable spots; teleporting between positions; people dropping out of the roster; unprompted extras; passing through walls or furniture.
 - **Continuity:** backward clocks; self-closing doors; objects moving without being picked up; frozen background people across elapsed minutes.
 - **Scale:** bobbleheads; inflated limbs; doll or chibi proportions; mid-scene resizing; forced perspective used to fake size; duplicate people or extra limbs.

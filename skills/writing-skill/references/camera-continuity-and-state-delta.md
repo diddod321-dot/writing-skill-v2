@@ -59,9 +59,9 @@ Never reset a character to a neutral stance, swap load-bearing feet without a st
 
 ## 6. Panel Layout
 
-- **Scene panels in one image:** when the user asks for scene panels, a panel strip, or an exact panel count in one image, use that exact count `[N]` as one horizontal row of edge-to-edge vertical panels, left to right, with uniform full height, clean vertical seams, and no borders or gutters. Do not add extra panels, stack rows, split the screen, use a grid, or leave comic frames.
+- **Scene panels in one image:** when the user asks for scene panels, a panel strip, or an exact panel count in one image, use that exact count `[N]` as one borderless horizontal row of side-by-side vertical panels, left to right, with uniform full height, clean vertical seams, and no borders or gutters. Do not add extra panels, stack rows, split the screen, use a grid, or leave comic frames.
 - **Separate image prompts:** when the user asks for image prompts or separate frames and does not ask for panels in one image, use one independent landscape frame per beat.
-- **Grid:** use a `2x2` grid only when the user explicitly asks for a grid.
+- **Banned layouts:** Never use grids (`2x2`, `3x3`, `2x3`, or any other grid) or stacked, vertically stacked, or top-to-bottom panels. These are the only layouts: one independent landscape frame per beat, or, when panels in one image are requested, the single horizontal row above with the exact panel count. For a requested grid or stacked layout, use that horizontal row with the requested count. Describe the layout affirmatively inside image prompts.
 - Keep each panel edge clean, with no sliver of the neighboring panel and no stray divider line.
 
 ## 7. Placement, Time & Room Continuity
